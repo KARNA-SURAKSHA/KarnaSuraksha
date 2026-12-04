@@ -1,0 +1,234 @@
+================================================================================
+DOCUMENT ID  : DOC005
+TITLE        : Tuberculosis NTEP Guidelines
+FILENAME     : Tuberculosis_NTEP_Guidelines.pdf
+CATEGORY     : Infectious Diseases
+FILE TYPE    : PDF
+PUBLISHER    : Not identifiable from filename alone
+DOCUMENT TYPE: Educational Document
+FILE PATH    : original_documents/infectious_diseases/Tuberculosis_NTEP_Guidelines.pdf
+================================================================================
+
+[Page 1]
+TUBERCULOSIS (TB)
+
+Clinical Overview, Symptoms, Prevention and Health Awareness
+
+Project: KarnaSuraksha – Community Health Surveillance System
+Category: Infectious Diseases
+Disease: Tuberculosis (TB)
+Document Type: General Health Awareness and Educational Reference
+Version: 1.0
+
+1. Introduction
+
+Tuberculosis (TB) is an infectious disease caused by bacteria belonging to the Mycobacterium
+tuberculosis complex.
+
+It most commonly affects the lungs (pulmonary TB), but it can also affect other parts of the body,
+including the brain, bones, kidneys and lymph nodes (extrapulmonary TB).
+
+TB is preventable and curable with appropriate medical treatment. Early identification and timely
+treatment are important for preventing transmission and reducing complications.
+
+India implements tuberculosis prevention, diagnosis and treatment activities through the National
+Tuberculosis Elimination Programme (NTEP).
+
+2. Causes and Transmission
+
+TB is caused by bacteria belonging to the Mycobacterium tuberculosis complex.
+
+Pulmonary TB spreads through the air when a person with infectious TB releases bacteria-containing
+particles while:
+- Coughing.
+- Sneezing.
+- Speaking.
+- Singing.
+
+People nearby may inhale these particles and become infected.
+
+Important points:
+- TB primarily spreads through the air, not through sharing food or drinking water.
+- Not everyone infected with TB bacteria develops active TB disease.
+- People with TB infection without active disease generally do not transmit TB.
+- Extrapulmonary TB is generally not infectious unless there is associated pulmonary or
+        laryngeal disease or another relevant transmission route.
+
+3. Common Symptoms
+
+Common symptoms of active pulmonary TB include:
+
+[Page 2]
+- Cough lasting two weeks or longer.
+- Coughing up sputum.
+- Blood in sputum in some cases.
+- Fever.
+- Night sweats.
+- Unexplained weight loss.
+- Loss of appetite.
+- Fatigue and weakness.
+- Chest pain.
+
+Symptoms of extrapulmonary TB depend on the organ affected.
+
+Persistent symptoms should be medically evaluated.
+
+4. Warning Signs and Complications
+
+Untreated TB can cause serious health complications.
+
+Warning signs requiring prompt medical assessment include:
+- Persistent cough.
+- Coughing up blood.
+- Unexplained weight loss.
+- Persistent fever and night sweats.
+- Severe weakness.
+- Persistent chest pain.
+
+Serious complications may include:
+- Lung damage.
+- Respiratory difficulties.
+- Spread of infection to other organs.
+- TB meningitis.
+- Severe illness and death if untreated.
+
+Seek urgent medical attention for significant breathing difficulties, substantial bleeding or altered
+consciousness.
+
+5. Diagnosis
+
+TB diagnosis requires appropriate medical assessment and investigations.
+
+Healthcare professionals may recommend:
+
+[Page 3]
+- Sputum examination.
+- Molecular diagnostic tests such as CBNAAT or Truenat.
+- Chest X-ray.
+- Other investigations depending on the suspected site of infection.
+
+India's NTEP uses approved diagnostic approaches to identify TB and assess drug resistance.
+
+People with suspected TB should visit an appropriate healthcare facility for testing.
+
+6. Clinical Management
+
+TB is treatable and curable with appropriate anti-tuberculosis medicines.
+
+Treatment depends on:
+- Type and location of TB.
+- Whether the infection is drug-sensitive or drug-resistant.
+- Patient's clinical condition.
+- Relevant diagnostic findings.
+
+General treatment principles include:
+- Taking prescribed medicines regularly.
+- Following the complete treatment plan.
+- Attending scheduled follow-up visits.
+- Reporting side effects to healthcare professionals.
+- Avoiding interruption of treatment without medical advice.
+
+Important medication safety precautions:
+- Never start TB medicines without medical evaluation.
+- Do not stop treatment because symptoms improve.
+- Do not skip doses or share prescribed medicines.
+- Drug-resistant TB requires specialist-guided management.
+
+7. Prevention and Precautions
+
+Respiratory Hygiene
+- Cover the mouth and nose when coughing or sneezing.
+- Dispose of used tissues safely.
+- Maintain good respiratory hygiene.
+
+Ventilation
+- Keep rooms well ventilated.
+
+[Page 4]
+- Allow fresh air to circulate.
+- Avoid overcrowded and poorly ventilated indoor spaces where possible.
+
+Early Detection
+- Seek medical assessment for a prolonged cough.
+- Encourage people with suspected TB symptoms to get tested.
+- Follow healthcare professional recommendations.
+
+Treatment and Infection Control
+- People diagnosed with infectious TB should follow healthcare professionals' instructions to
+       reduce transmission.
+- Follow recommended respiratory precautions.
+- Maintain treatment adherence.
+
+Vaccination
+
+The Bacille Calmette-Guérin (BCG) vaccine is included in India's childhood immunization programme.
+
+BCG provides important protection against severe forms of childhood TB, although it does not
+prevent all forms of TB infection or disease.
+
+8. India's National Tuberculosis Elimination Programme (NTEP)
+
+India implements TB prevention and control activities through the National Tuberculosis Elimination
+Programme.
+
+Important programme activities include:
+- Early identification of people with suspected TB.
+- Free diagnostic services through designated public-health facilities.
+- Access to appropriate TB treatment.
+- Drug-resistance testing where indicated.
+- Treatment monitoring and follow-up.
+- Community awareness and participation.
+- Support for people affected by TB.
+
+People can approach government health facilities for information about available TB services.
+
+9. When Should You Visit a Healthcare Facility?
+
+Seek medical evaluation if experiencing:
+- Cough lasting two weeks or longer.
+- Persistent fever.
+- Night sweats.
+
+[Page 5]
+- Unexplained weight loss.
+- Coughing up blood.
+- Persistent chest pain.
+- Unexplained weakness.
+
+Seek urgent medical care for severe breathing difficulties, significant coughing of blood or altered
+consciousness.
+
+Early testing and treatment help protect both individuals and communities.
+
+10. Community Health Awareness
+
+Community participation plays an important role in TB prevention and control.
+
+Recommended community-level measures include:
+
+    1.  Promoting awareness of persistent cough and other TB symptoms.
+
+    2.  Encouraging early testing.
+
+    3.  Reducing stigma and discrimination against people affected by TB.
+
+    4.  Supporting treatment adherence.
+
+    5.  Promoting well-ventilated living environments.
+
+    6.  Encouraging household and contact evaluation as advised by healthcare professionals.
+
+    7.  Sharing accurate information about government TB services.
+
+Community health workers can help connect individuals with suspected symptoms to appropriate
+healthcare facilities.
+
+11. Key Takeaways
+- TB is a bacterial infectious disease.
+- It most commonly affects the lungs.
+- Pulmonary TB spreads through the air.
+- A persistent cough, fever, night sweats and unexplained weight loss are important
+       symptoms.
+- TB is preventable and curable with appropriate treatment.
+- Completing prescribed treatment is essential.
+- Early diagnosis and community awareness help reduce transmission.

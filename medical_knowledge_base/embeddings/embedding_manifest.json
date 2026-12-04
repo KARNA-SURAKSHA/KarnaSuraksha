@@ -1,0 +1,40 @@
+{
+  "generated_at": "2026-11-26T12:21:59.618174",
+  "model_name": "BAAI/bge-small-en-v1.5",
+  "local_model_dir": "backend/models/bge-small-en-v1.5",
+  "inference_runtime": "onnxruntime==1.32.0",
+  "execution_provider": "CPUExecutionProvider",
+  "pooling": "cls_token",
+  "normalization": "L2",
+  "dtype": "float32",
+  "embedding_dimension": 384,
+  "max_sequence_length": 512,
+  "truncation_enabled": false,
+  "batch_size": 16,
+  "source_chunks_file": "medical_knowledge_base/chunks_v2/chunks.json",
+  "total_documents": 29,
+  "total_chunks": 1146,
+  "matrix_shape": [
+    1146,
+    384
+  ],
+  "inference_time_seconds": 196.01,
+  "total_time_seconds": 197.65,
+  "avg_ms_per_chunk": 171.04,
+  "validation": {
+    "all_finite": true,
+    "has_nan": false,
+    "has_inf": false,
+    "min_l2_norm": 1.0,
+    "max_l2_norm": 1.0,
+    "batch_vs_single_max_diff": 0.0,
+    "unique_chunk_ids": 1146,
+    "unique_document_ids": 29,
+    "truncated_chunks": 0
+  },
+  "outputs": {
+    "embeddings_file": "embeddings.npy",
+    "metadata_file": "embedding_metadata.json",
+    "manifest_file": "embedding_manifest.json"
+  }
+}

@@ -1,0 +1,429 @@
+{
+  "created_at": "2026-11-26T12:39:13.753722",
+  "total_questions": 28,
+  "questions": [
+    {
+      "question_id": "Q01",
+      "topic_area": "Dengue symptoms, warning signs and prevention",
+      "query": "What are the warning signs of severe dengue that require urgent hospital care?",
+      "expected_doc_ids": [
+        "DOC001",
+        "DOC008",
+        "DOC009"
+      ],
+      "expected_topics": [
+        "dengue warning signs",
+        "abdominal pain",
+        "bleeding",
+        "shock",
+        "referral"
+      ]
+    },
+    {
+      "question_id": "Q02",
+      "topic_area": "Dengue symptoms, warning signs and prevention",
+      "query": "How does dengue fever spread and how can families prevent mosquito breeding?",
+      "expected_doc_ids": [
+        "DOC001",
+        "DOC010"
+      ],
+      "expected_topics": [
+        "Aedes mosquito",
+        "standing water",
+        "vector control",
+        "dengue prevention"
+      ]
+    },
+    {
+      "question_id": "Q03",
+      "topic_area": "Malaria symptoms and prevention",
+      "query": "What are common malaria symptoms and how can I protect my family from malaria?",
+      "expected_doc_ids": [
+        "DOC002",
+        "DOC010"
+      ],
+      "expected_topics": [
+        "malaria",
+        "mosquito nets",
+        "ITN",
+        "vector prevention"
+      ]
+    },
+    {
+      "question_id": "Q04",
+      "topic_area": "Malaria symptoms and prevention",
+      "query": "What global strategies and preventive interventions are used to control malaria?",
+      "expected_doc_ids": [
+        "DOC002",
+        "DOC010"
+      ],
+      "expected_topics": [
+        "malaria control",
+        "chemoprevention",
+        "SMC",
+        "ITN",
+        "WHO malaria"
+      ]
+    },
+    {
+      "question_id": "Q05",
+      "topic_area": "Typhoid symptoms, transmission and prevention",
+      "query": "How do people get typhoid fever and what are its common symptoms?",
+      "expected_doc_ids": [
+        "DOC007"
+      ],
+      "expected_topics": [
+        "Salmonella Typhi",
+        "contaminated water",
+        "prolonged fever",
+        "typhoid symptoms"
+      ]
+    },
+    {
+      "question_id": "Q06",
+      "topic_area": "Typhoid symptoms, transmission and prevention",
+      "query": "How can typhoid be prevented through safe water and food hygiene?",
+      "expected_doc_ids": [
+        "DOC007",
+        "DOC011"
+      ],
+      "expected_topics": [
+        "safe drinking water",
+        "food hygiene",
+        "handwashing",
+        "typhoid prevention"
+      ]
+    },
+    {
+      "question_id": "Q07",
+      "topic_area": "Chikungunya and influenza",
+      "query": "Why does chikungunya cause severe joint pain and what are its warning signs?",
+      "expected_doc_ids": [
+        "DOC003"
+      ],
+      "expected_topics": [
+        "chikungunya",
+        "joint pain",
+        "Aedes",
+        "warning signs"
+      ]
+    },
+    {
+      "question_id": "Q08",
+      "topic_area": "Chikungunya and influenza",
+      "query": "What are the symptoms of influenza flu and who is at higher risk of complications?",
+      "expected_doc_ids": [
+        "DOC004",
+        "DOC014"
+      ],
+      "expected_topics": [
+        "influenza",
+        "respiratory",
+        "high-risk",
+        "fever",
+        "cough"
+      ]
+    },
+    {
+      "question_id": "Q09",
+      "topic_area": "COVID-19 and tuberculosis",
+      "query": "What symptoms of COVID-19 mean a person needs immediate medical attention?",
+      "expected_doc_ids": [
+        "DOC006",
+        "DOC009"
+      ],
+      "expected_topics": [
+        "COVID-19",
+        "difficulty breathing",
+        "chest pain",
+        "emergency"
+      ]
+    },
+    {
+      "question_id": "Q10",
+      "topic_area": "COVID-19 and tuberculosis",
+      "query": "What are the symptoms of tuberculosis TB and why is completing treatment important?",
+      "expected_doc_ids": [
+        "DOC005"
+      ],
+      "expected_topics": [
+        "tuberculosis",
+        "NTEP",
+        "persistent cough",
+        "treatment completion"
+      ]
+    },
+    {
+      "question_id": "Q11",
+      "topic_area": "Mosquito control and vector prevention",
+      "query": "How can communities eliminate mosquito breeding sites around homes?",
+      "expected_doc_ids": [
+        "DOC010",
+        "DOC018"
+      ],
+      "expected_topics": [
+        "stagnant water",
+        "breeding sites",
+        "larvae",
+        "mosquito control"
+      ]
+    },
+    {
+      "question_id": "Q12",
+      "topic_area": "Mosquito control and vector prevention",
+      "query": "What personal protection measures help prevent mosquito bites during the day and night?",
+      "expected_doc_ids": [
+        "DOC010",
+        "DOC001"
+      ],
+      "expected_topics": [
+        "mosquito nets",
+        "repellents",
+        "protective clothing",
+        "screens"
+      ]
+    },
+    {
+      "question_id": "Q13",
+      "topic_area": "Safe drinking water and food hygiene",
+      "query": "How can households make drinking water safe to avoid waterborne diseases?",
+      "expected_doc_ids": [
+        "DOC011",
+        "DOC007"
+      ],
+      "expected_topics": [
+        "boiling water",
+        "safe storage",
+        "chlorination",
+        "waterborne"
+      ]
+    },
+    {
+      "question_id": "Q14",
+      "topic_area": "Safe drinking water and food hygiene",
+      "query": "What food hygiene practices prevent stomach infections at home?",
+      "expected_doc_ids": [
+        "DOC011",
+        "DOC012"
+      ],
+      "expected_topics": [
+        "washing vegetables",
+        "cooking thoroughly",
+        "covered food",
+        "hygiene"
+      ]
+    },
+    {
+      "question_id": "Q15",
+      "topic_area": "Handwashing and sanitation",
+      "query": "When should people wash their hands with soap and water to prevent infections?",
+      "expected_doc_ids": [
+        "DOC012",
+        "DOC013"
+      ],
+      "expected_topics": [
+        "handwashing",
+        "soap and water",
+        "before eating",
+        "after toilet"
+      ]
+    },
+    {
+      "question_id": "Q16",
+      "topic_area": "Handwashing and sanitation",
+      "query": "Why is proper sanitation and waste disposal important for community health?",
+      "expected_doc_ids": [
+        "DOC012",
+        "DOC016"
+      ],
+      "expected_topics": [
+        "sanitation",
+        "waste disposal",
+        "toilets",
+        "community hygiene"
+      ]
+    },
+    {
+      "question_id": "Q17",
+      "topic_area": "Respiratory infection prevention",
+      "query": "How can respiratory infections be prevented in crowded places and households?",
+      "expected_doc_ids": [
+        "DOC014",
+        "DOC004",
+        "DOC006"
+      ],
+      "expected_topics": [
+        "cough etiquette",
+        "ventilation",
+        "masks",
+        "respiratory prevention"
+      ]
+    },
+    {
+      "question_id": "Q18",
+      "topic_area": "Respiratory infection prevention",
+      "query": "What precautions should someone with a cough or fever take to protect others?",
+      "expected_doc_ids": [
+        "DOC014",
+        "DOC013"
+      ],
+      "expected_topics": [
+        "staying home",
+        "covering cough",
+        "mask",
+        "hand hygiene"
+      ]
+    },
+    {
+      "question_id": "Q19",
+      "topic_area": "Community health surveillance",
+      "query": "How does community health surveillance help detect disease outbreaks early?",
+      "expected_doc_ids": [
+        "DOC015",
+        "DOC019"
+      ],
+      "expected_topics": [
+        "surveillance",
+        "early detection",
+        "disease reporting",
+        "outbreak"
+      ]
+    },
+    {
+      "question_id": "Q20",
+      "topic_area": "Community health surveillance",
+      "query": "What is the role of community participation and rural primary healthcare in disease control?",
+      "expected_doc_ids": [
+        "DOC016",
+        "DOC017",
+        "DOC015"
+      ],
+      "expected_topics": [
+        "community participation",
+        "primary healthcare",
+        "rural health",
+        "awareness"
+      ]
+    },
+    {
+      "question_id": "Q21",
+      "topic_area": "Maternal and child health",
+      "query": "What antenatal care and nutrition practices are important during pregnancy?",
+      "expected_doc_ids": [
+        "DOC022",
+        "DOC020"
+      ],
+      "expected_topics": [
+        "antenatal care",
+        "pregnancy",
+        "iron folic acid",
+        "maternal health"
+      ]
+    },
+    {
+      "question_id": "Q22",
+      "topic_area": "Maternal and child health",
+      "query": "Why are child immunization and regular growth monitoring important?",
+      "expected_doc_ids": [
+        "DOC022",
+        "DOC020"
+      ],
+      "expected_topics": [
+        "immunization",
+        "vaccination",
+        "child health",
+        "RMNCH+A"
+      ]
+    },
+    {
+      "question_id": "Q23",
+      "topic_area": "Nutrition and general health",
+      "query": "What makes a balanced healthy diet for everyday wellness?",
+      "expected_doc_ids": [
+        "DOC025",
+        "DOC021"
+      ],
+      "expected_topics": [
+        "balanced diet",
+        "fruits vegetables",
+        "nutrition",
+        "hydration"
+      ]
+    },
+    {
+      "question_id": "Q24",
+      "topic_area": "Nutrition and general health",
+      "query": "How do regular physical activity and preventive health checkups prevent chronic diseases?",
+      "expected_doc_ids": [
+        "DOC026",
+        "DOC024",
+        "DOC028"
+      ],
+      "expected_topics": [
+        "physical activity",
+        "screening",
+        "non-communicable diseases",
+        "prevention"
+      ]
+    },
+    {
+      "question_id": "Q25",
+      "topic_area": "Nutrition and general health",
+      "query": "How should people take care of their oral and dental hygiene daily?",
+      "expected_doc_ids": [
+        "DOC027"
+      ],
+      "expected_topics": [
+        "brushing",
+        "oral health",
+        "dental hygiene",
+        "gum disease"
+      ]
+    },
+    {
+      "question_id": "Q26",
+      "topic_area": "First aid and emergency preparedness",
+      "query": "What basic first aid steps should be taken for minor burns, cuts, or fainting?",
+      "expected_doc_ids": [
+        "DOC023"
+      ],
+      "expected_topics": [
+        "first aid",
+        "burns",
+        "cuts",
+        "bleeding",
+        "fainting"
+      ]
+    },
+    {
+      "question_id": "Q27",
+      "topic_area": "First aid and emergency preparedness",
+      "query": "Which emergency symptoms mean someone must go to the hospital immediately?",
+      "expected_doc_ids": [
+        "DOC009",
+        "DOC008"
+      ],
+      "expected_topics": [
+        "chest pain",
+        "breathing difficulty",
+        "unconsciousness",
+        "seizures"
+      ]
+    },
+    {
+      "question_id": "Q28",
+      "topic_area": "First aid and emergency preparedness",
+      "query": "How should communities prepare for seasonal diseases and public health emergencies?",
+      "expected_doc_ids": [
+        "DOC018",
+        "DOC019"
+      ],
+      "expected_topics": [
+        "seasonal diseases",
+        "monsoon",
+        "emergency preparedness",
+        "response"
+      ]
+    }
+  ]
+}

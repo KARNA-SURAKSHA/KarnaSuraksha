@@ -1,0 +1,1330 @@
+import { useState } from "react";
+
+import {
+  ArrowLeft,
+  ClipboardList,
+  Eye,
+  EyeOff,
+  Loader2,
+  LockKeyhole,
+  LogIn,
+  Search,
+  ShieldCheck,
+  ShieldPlus,
+  Stethoscope,
+  User,
+  Users,
+  UsersRound,
+  HeartPulse,
+} from "lucide-react";
+
+import {
+  FaGithub,
+  FaLinkedin,
+} from "react-icons/fa";
+
+import { FaXTwitter } from "react-icons/fa6";
+
+import { useAuth } from "../context/AuthContext";
+
+import "./AdminLogin.css";
+import "./AgentLogin.css";
+import "./MedicalSupervisorLogin.css";
+
+import agentLoginImage from "../assets/ui/agent-login-left-reference.png";
+import adminLoginImage from "../assets/ui/admin-login-left-reference.png";
+import emblem from "../assets/landing/emblem.png";
+import supervisorPulse from "../assets/ui/medical-pulse-illustration.png";
+import supervisorSkyline from "../assets/ui/medical-dashboard-skyline.png";
+import supervisorCard from "../assets/ui/medical-supervisor-sidebar-card.png";
+import supervisorLoginReference from "../assets/ui/medical-supervisor-login-reference.png";
+
+
+// ============================================================
+// ROLE CONFIGURATION
+// ============================================================
+
+const ROLE_META = {
+  agent: {
+    label: "Agent Portal",
+    icon: ClipboardList,
+    hint: "Submit your taluk's weekly disease report.",
+  },
+
+  medical_supervisor: {
+    label: "Medical Supervisor Portal",
+    icon: Stethoscope,
+    hint: "Verify disease reports and review agent issues.",
+  },
+
+  admin: {
+    label: "Admin Portal",
+    icon: ShieldCheck,
+    hint: "Manage agents, reports, and predictions.",
+  },
+};
+
+const AGENT_LOGIN_FEATURES = [
+  {
+    title: "Report",
+    description: "Submit disease reports and unusual cases.",
+    Icon: ClipboardList,
+    tone: "report",
+  },
+  {
+    title: "Track",
+    description: "Monitor trends and emerging patterns.",
+    Icon: Search,
+    tone: "track",
+  },
+  {
+    title: "Prevent",
+    description: "Enable faster response and control measures.",
+    Icon: ShieldPlus,
+    tone: "prevent",
+  },
+  {
+    title: "Protect",
+    description: "Safer and healthier communities for all.",
+    Icon: UsersRound,
+    tone: "protect",
+  },
+];
+
+const ADMIN_LOGIN_FEATURES = [
+  {
+    title: "Manage",
+    description: "Agents, supervisors and users.",
+    Icon: Users,
+  },
+  {
+    title: "Monitor",
+    description: "Reports and disease trends.",
+    Icon: ClipboardList,
+  },
+  {
+    title: "Ensure",
+    description: "System performance and data integrity.",
+    Icon: ShieldCheck,
+  },
+];
+
+
+// ============================================================
+// MAIN LOGIN COMPONENT
+// ============================================================
+
+export default function Login({
+  role,
+  onSuccess,
+  onBack,
+}) {
+
+  /*
+   * Admin remains completely separate.
+   *
+   * Agent has its own dedicated login page.
+   *
+   * Medical Supervisor continues using StandardLogin.
+   */
+
+  if (role === "admin") {
+
+    return (
+      <AdminLogin
+        onSuccess={onSuccess}
+        onBack={onBack}
+      />
+    );
+
+  }
+
+
+  if (role === "agent") {
+
+    return (
+      <AgentLogin
+        onSuccess={onSuccess}
+        onBack={onBack}
+      />
+    );
+
+  }
+
+
+  return (
+    <StandardLogin
+      role={role}
+      onSuccess={onSuccess}
+      onBack={onBack}
+    />
+  );
+}
+
+
+// ============================================================
+// AGENT LOGIN
+// ============================================================
+
+function AgentLogin({
+  onSuccess,
+  onBack,
+}) {
+
+  const { login } = useAuth();
+
+  const [
+    username,
+    setUsername,
+  ] = useState("");
+
+  const [
+    password,
+    setPassword,
+  ] = useState("");
+
+  const [
+    showPassword,
+    setShowPassword,
+  ] = useState(false);
+
+  const [
+    error,
+    setError,
+  ] = useState("");
+
+  const [
+    loading,
+    setLoading,
+  ] = useState(false);
+
+
+  // ==========================================================
+  // LOGIN
+  // ==========================================================
+
+  const handleSubmit = async (event) => {
+
+    event.preventDefault();
+
+    if (loading) {
+      return;
+    }
+
+    setError("");
+
+    const cleanUsername =
+      username.trim();
+
+
+    if (!cleanUsername) {
+
+      setError(
+        "Please enter your username."
+      );
+
+      return;
+    }
+
+
+    if (!password) {
+
+      setError(
+        "Please enter your password."
+      );
+
+      return;
+    }
+
+
+    setLoading(true);
+
+
+    try {
+
+      /*
+       * IMPORTANT:
+       *
+       * Existing authentication flow is unchanged.
+       */
+
+      const session =
+        await login(
+          cleanUsername,
+          password,
+          "agent"
+        );
+
+
+      onSuccess(session);
+
+    } catch (err) {
+
+      setError(
+        err?.message ||
+        "Unable to log in. Please check your credentials and try again."
+      );
+
+    } finally {
+
+      setLoading(false);
+
+    }
+  };
+
+
+  // ==========================================================
+  // RENDER
+  // ==========================================================
+
+  return (
+
+    <div className="agent-login-page">
+
+      {/* ======================================================
+          LEFT REFERENCE ARTWORK
+      ====================================================== */}
+
+      <div
+        className="agent-login-background"
+        aria-hidden="true"
+      >
+
+        <img
+          src={agentLoginImage}
+          alt=""
+          className="agent-login-background-image"
+        />
+
+      </div>
+
+      <div className="agent-login-desktop-brand-logo" aria-hidden="true">
+        <img src={emblem} alt="" />
+      </div>
+
+
+      {/* ======================================================
+          SOFT TRANSITION INTO LOGIN AREA
+      ====================================================== */}
+
+      <div
+        className="agent-login-background-fade"
+        aria-hidden="true"
+      />
+
+
+      {/* ======================================================
+          TOP RIGHT DECORATION
+      ====================================================== */}
+
+      <div
+        className="agent-login-top-shape"
+        aria-hidden="true"
+      >
+
+        <div className="agent-login-dots">
+
+          {Array.from({
+            length: 15,
+          }).map((_, index) => (
+
+            <span
+              key={index}
+            />
+
+          ))}
+
+        </div>
+
+      </div>
+
+
+      {/* ======================================================
+          BOTTOM RIGHT DECORATION
+      ====================================================== */}
+
+      <div
+        className="agent-login-bottom-shape"
+        aria-hidden="true"
+      />
+
+      <header className="agent-login-mobile-header">
+        <div className="agent-login-mobile-brand">
+          <img className="agent-login-mobile-brand-logo" src={emblem} alt="" />
+          <span>
+            <strong>KARNA SURAKSHA</strong>
+            <small>Hyperlocal Disease Surveillance</small>
+          </span>
+        </div>
+      </header>
+
+      <section className="agent-login-mobile-intro" aria-label="About Karna Suraksha">
+        <h2>
+          <span>Your Data.</span>
+          <strong>Healthier Communities.</strong>
+        </h2>
+        <p>Report, track and help prevent disease outbreaks at the taluk level.</p>
+
+        <div className="agent-login-mobile-features">
+          {AGENT_LOGIN_FEATURES.map(({ title, description, Icon, tone }) => (
+            <div className={`agent-login-mobile-feature agent-login-mobile-feature--${tone}`} key={title}>
+              <span className="agent-login-mobile-feature-icon">
+                <Icon size={28} strokeWidth={2.2} aria-hidden="true" />
+              </span>
+              <span className="agent-login-mobile-feature-copy">
+                <strong>{title}</strong>
+                <small>{description}</small>
+              </span>
+            </div>
+          ))}
+        </div>
+      </section>
+
+
+      {/* ======================================================
+          LOGIN CONTENT
+      ====================================================== */}
+
+      <main className="agent-login-content">
+
+        <section className="agent-login-card">
+
+
+          {/* ==================================================
+              AGENT ICON
+          ================================================== */}
+
+          <div
+            className="agent-login-icon"
+            aria-hidden="true"
+          >
+
+            <UsersRound
+              size={39}
+              strokeWidth={2}
+            />
+
+          </div>
+
+
+          {/* ==================================================
+              HEADING
+          ================================================== */}
+
+          <div className="agent-login-heading">
+
+            <h1>
+              Agent Portal
+            </h1>
+
+            <p>
+              Submit your taluk's weekly disease report.
+            </p>
+
+          </div>
+
+
+          {/* ==================================================
+              LOGIN FORM
+          ================================================== */}
+
+          <form
+            className="agent-login-form"
+            onSubmit={handleSubmit}
+            noValidate
+          >
+
+
+            {/* =================================================
+                USERNAME
+            ================================================= */}
+
+            <div className="agent-login-field">
+
+              <label htmlFor="agent-username">
+                Username
+              </label>
+
+
+              <div className="agent-login-input-wrapper">
+
+                <User
+                  className="agent-login-input-icon"
+                  size={22}
+                  strokeWidth={1.9}
+                  aria-hidden="true"
+                />
+
+
+                <input
+                  id="agent-username"
+                  type="text"
+                  value={username}
+                  onChange={(event) => {
+
+                    setUsername(
+                      event.target.value
+                    );
+
+                    if (error) {
+                      setError("");
+                    }
+
+                  }}
+                  placeholder="Enter your username"
+                  autoComplete="username"
+                  disabled={loading}
+                  required
+                />
+
+              </div>
+
+            </div>
+
+
+            {/* =================================================
+                PASSWORD
+            ================================================= */}
+
+            <div className="agent-login-field">
+
+              <label htmlFor="agent-password">
+                Password
+              </label>
+
+
+              <div className="agent-login-input-wrapper">
+
+                <LockKeyhole
+                  className="agent-login-input-icon"
+                  size={22}
+                  strokeWidth={1.9}
+                  aria-hidden="true"
+                />
+
+
+                <input
+                  id="agent-password"
+                  type={
+                    showPassword
+                      ? "text"
+                      : "password"
+                  }
+                  value={password}
+                  onChange={(event) => {
+
+                    setPassword(
+                      event.target.value
+                    );
+
+                    if (error) {
+                      setError("");
+                    }
+
+                  }}
+                  placeholder="••••••••"
+                  autoComplete="current-password"
+                  disabled={loading}
+                  required
+                />
+
+
+                <button
+                  type="button"
+                  className="agent-login-password-toggle"
+                  onClick={() =>
+                    setShowPassword(
+                      (previous) =>
+                        !previous
+                    )
+                  }
+                  disabled={loading}
+                  aria-label={
+                    showPassword
+                      ? "Hide password"
+                      : "Show password"
+                  }
+                >
+
+                  {showPassword ? (
+
+                    <EyeOff
+                      size={20}
+                      strokeWidth={1.9}
+                    />
+
+                  ) : (
+
+                    <Eye
+                      size={20}
+                      strokeWidth={1.9}
+                    />
+
+                  )}
+
+                </button>
+
+              </div>
+
+            </div>
+
+
+            {/* =================================================
+                ERROR
+            ================================================= */}
+
+            {error && (
+
+              <div
+                className="agent-login-error"
+                role="alert"
+              >
+
+                {error}
+
+              </div>
+
+            )}
+
+
+            {/* =================================================
+                LOGIN BUTTON
+            ================================================= */}
+
+            <button
+              type="submit"
+              className="agent-login-submit"
+              disabled={loading}
+            >
+
+              {loading ? (
+
+                <>
+
+                  <Loader2
+                    size={21}
+                    className="agent-login-spinner"
+                    aria-hidden="true"
+                  />
+
+                  <span>
+                    Logging in...
+                  </span>
+
+                </>
+
+              ) : (
+
+                <>
+
+                  <LogIn
+                    size={22}
+                    strokeWidth={2.4}
+                    aria-hidden="true"
+                  />
+
+                  <span>
+                    Log in
+                  </span>
+
+                </>
+
+              )}
+
+            </button>
+
+          </form>
+
+
+          {/* ==================================================
+              DIVIDER
+          ================================================== */}
+
+          <div className="agent-login-divider" />
+
+
+          {/* ==================================================
+              BACK TO HOME
+          ================================================== */}
+
+          <button
+            type="button"
+            className="agent-login-back"
+            onClick={onBack}
+            disabled={loading}
+          >
+
+            <ArrowLeft
+              size={16}
+              strokeWidth={1.9}
+              aria-hidden="true"
+            />
+
+            <span>
+              Back to home
+            </span>
+
+          </button>
+
+
+        </section>
+
+      </main>
+
+      <div className="agent-login-mobile-landscape" aria-hidden="true">
+        <img src={agentLoginImage} alt="" />
+      </div>
+
+      <footer className="agent-login-mobile-footer">
+        <div className="agent-login-mobile-footer-main">
+          <div className="agent-login-mobile-footer-brand">
+            <img src={emblem} alt="" />
+            <span>
+              <strong>Karna Suraksha</strong>
+              <small>Disease Surveillance Platform</small>
+            </span>
+          </div>
+
+          <div className="agent-login-mobile-footer-pillars">
+            <span><ShieldCheck aria-hidden="true" />Safe Communities</span>
+            <span><HeartPulse aria-hidden="true" />Better Health</span>
+            <span className="agent-login-mobile-footer-pillar--together"><Users aria-hidden="true" />Stronger Together</span>
+          </div>
+
+          <div className="agent-login-mobile-footer-social">
+            <strong>Connect With Us</strong>
+            <span>
+              <a href="#" aria-label="X" onClick={(event) => event.preventDefault()}>
+                <FaXTwitter aria-hidden="true" />
+              </a>
+              <a href="#" aria-label="LinkedIn" onClick={(event) => event.preventDefault()}>
+                <FaLinkedin aria-hidden="true" />
+              </a>
+              <a href="#" aria-label="GitHub" onClick={(event) => event.preventDefault()}>
+                <FaGithub aria-hidden="true" />
+              </a>
+            </span>
+          </div>
+
+          <p>© {new Date().getFullYear()} Karna Suraksha. All rights reserved.</p>
+        </div>
+      </footer>
+
+    </div>
+  );
+}
+
+
+// ============================================================
+// ADMIN LOGIN
+//
+// EXISTING ADMIN LOGIN
+// ============================================================
+
+function AdminLogin({
+  onSuccess,
+  onBack,
+}) {
+
+  const { login } = useAuth();
+
+
+  // ==========================================================
+  // STATE
+  // ==========================================================
+
+  const [
+    username,
+    setUsername,
+  ] = useState("");
+
+
+  const [
+    password,
+    setPassword,
+  ] = useState("");
+
+
+  const [
+    showPassword,
+    setShowPassword,
+  ] = useState(false);
+
+
+  const [
+    error,
+    setError,
+  ] = useState("");
+
+
+  const [
+    loading,
+    setLoading,
+  ] = useState(false);
+
+
+  // ==========================================================
+  // SUBMIT
+  // ==========================================================
+
+  const handleSubmit = async (event) => {
+
+    event.preventDefault();
+
+
+    if (loading) {
+      return;
+    }
+
+
+    setError("");
+
+
+    const cleanUsername =
+      username.trim();
+
+
+    if (!cleanUsername) {
+
+      setError(
+        "Please enter your username."
+      );
+
+      return;
+    }
+
+
+    if (!password) {
+
+      setError(
+        "Please enter your password."
+      );
+
+      return;
+    }
+
+
+    setLoading(true);
+
+
+    try {
+
+      const session =
+        await login(
+          cleanUsername,
+          password,
+          "admin"
+        );
+
+
+      onSuccess(session);
+
+    } catch (err) {
+
+      setError(
+        err?.message ||
+        "Unable to log in. Please check your credentials and try again."
+      );
+
+    } finally {
+
+      setLoading(false);
+
+    }
+  };
+
+
+  // ==========================================================
+  // RENDER
+  // ==========================================================
+
+  return (
+
+    <div className="admin-login-page">
+      <section
+        className="admin-login-hero"
+        aria-label="Karna Suraksha administration"
+      >
+        <div className="admin-login-hero-image" />
+        <div className="admin-login-hero-brand" aria-hidden="true">
+          <img src={emblem} alt="" />
+        </div>
+      </section>
+
+      <header className="admin-login-mobile-intro">
+        <div className="admin-login-mobile-brand">
+          <img src={emblem} alt="" />
+          <span>
+            <strong>KARNA SURAKSHA</strong>
+            <small>Hyperlocal Disease Surveillance</small>
+          </span>
+        </div>
+        <h2>
+          <span>Smarter Surveillance.</span>
+          <strong>Stronger Communities.</strong>
+        </h2>
+        <p>Administer, monitor, and manage the entire surveillance system for a healthier tomorrow.</p>
+        <div className="admin-login-mobile-features">
+          {ADMIN_LOGIN_FEATURES.map(({ title, description, Icon }) => (
+            <div className="admin-login-mobile-feature" key={title}>
+              <span className="admin-login-mobile-feature-icon">
+                <Icon aria-hidden="true" />
+              </span>
+              <strong>{title}</strong>
+              <small>{description}</small>
+            </div>
+          ))}
+        </div>
+      </header>
+
+      <main className="admin-login-panel">
+        <div
+          className="admin-login-decoration admin-login-decoration-top"
+          aria-hidden="true"
+        />
+        <div
+          className="admin-login-decoration admin-login-decoration-bottom"
+          aria-hidden="true"
+        />
+
+        <div className="admin-login-card">
+          <div className="admin-login-icon">
+            <ShieldPlus
+              size={44}
+              strokeWidth={2.15}
+            />
+          </div>
+
+          <div className="admin-login-heading">
+            <h1>Admin Portal</h1>
+            <p>
+              Sign in to access the admin dashboard and
+              <br className="admin-login-desktop-break" />
+              manage the surveillance system.
+            </p>
+          </div>
+
+          <form
+            className="admin-login-form"
+            onSubmit={handleSubmit}
+          >
+            <div className="admin-login-field">
+              <label htmlFor="admin-username">
+                Username
+              </label>
+              <div className="admin-login-input-wrapper">
+                <User
+                  className="admin-login-input-icon"
+                  size={23}
+                  strokeWidth={2}
+                />
+                <input
+                  id="admin-username"
+                  type="text"
+                  value={username}
+                  onChange={(event) =>
+                    setUsername(
+                      event.target.value
+                    )
+                  }
+                  placeholder="Enter your username"
+                  autoComplete="username"
+                  disabled={loading}
+                  required
+                />
+              </div>
+            </div>
+
+            <div className="admin-login-field">
+              <label htmlFor="admin-password">
+                Password
+              </label>
+              <div className="admin-login-input-wrapper">
+                <LockKeyhole
+                  className="admin-login-input-icon"
+                  size={23}
+                  strokeWidth={2}
+                />
+                <input
+                  id="admin-password"
+                  type={
+                    showPassword
+                      ? "text"
+                      : "password"
+                  }
+                  value={password}
+                  onChange={(event) =>
+                    setPassword(
+                      event.target.value
+                    )
+                  }
+                  placeholder="••••••••"
+                  autoComplete="current-password"
+                  disabled={loading}
+                  required
+                />
+                <button
+                  type="button"
+                  className="admin-login-password-toggle"
+                  onClick={() =>
+                    setShowPassword(
+                      (previous) =>
+                        !previous
+                    )
+                  }
+                  aria-label={
+                    showPassword
+                      ? "Hide password"
+                      : "Show password"
+                  }
+                  disabled={loading}
+                >
+                  {showPassword ? (
+                    <EyeOff
+                      size={21}
+                      strokeWidth={2}
+                    />
+                  ) : (
+                    <Eye
+                      size={21}
+                      strokeWidth={2}
+                    />
+                  )}
+                </button>
+              </div>
+            </div>
+
+            {error && (
+              <div
+                className="admin-login-error"
+                role="alert"
+              >
+                {error}
+              </div>
+            )}
+
+            <button
+              type="submit"
+              className="admin-login-submit"
+              disabled={loading}
+            >
+              {loading ? (
+                <>
+                  <Loader2
+                    size={21}
+                    className="admin-login-spinner"
+                  />
+                  <span>Logging in...</span>
+                </>
+              ) : (
+                <>
+                  <LogIn
+                    size={22}
+                    strokeWidth={2.4}
+                  />
+                  <span>Log in</span>
+                </>
+              )}
+            </button>
+          </form>
+
+          <div className="admin-login-divider" />
+
+          <button
+            type="button"
+            className="admin-login-back"
+            onClick={onBack}
+            disabled={loading}
+          >
+            <ArrowLeft size={16} />
+            <span>Back to home</span>
+          </button>
+        </div>
+      </main>
+
+      <div className="agent-login-mobile-landscape" aria-hidden="true">
+        <img src={adminLoginImage} alt="" />
+      </div>
+
+      <footer className="agent-login-mobile-footer">
+        <div className="agent-login-mobile-footer-main">
+          <div className="agent-login-mobile-footer-brand">
+            <img src={emblem} alt="" />
+            <span>
+              <strong>Karna Suraksha</strong>
+              <small>Disease Surveillance Platform</small>
+            </span>
+          </div>
+
+          <div className="agent-login-mobile-footer-pillars">
+            <span><ShieldCheck aria-hidden="true" />Safe Communities</span>
+            <span><HeartPulse aria-hidden="true" />Better Health</span>
+            <span className="agent-login-mobile-footer-pillar--together"><Users aria-hidden="true" />Stronger Together</span>
+          </div>
+
+          <div className="agent-login-mobile-footer-social">
+            <strong>Connect With Us</strong>
+            <span>
+              <a href="#" aria-label="X" onClick={(event) => event.preventDefault()}>
+                <FaXTwitter aria-hidden="true" />
+              </a>
+              <a href="#" aria-label="LinkedIn" onClick={(event) => event.preventDefault()}>
+                <FaLinkedin aria-hidden="true" />
+              </a>
+              <a href="#" aria-label="GitHub" onClick={(event) => event.preventDefault()}>
+                <FaGithub aria-hidden="true" />
+              </a>
+            </span>
+          </div>
+
+          <p>© {new Date().getFullYear()} Karna Suraksha. All rights reserved.</p>
+        </div>
+      </footer>
+    </div>
+  );
+}
+
+
+// ============================================================
+// STANDARD LOGIN
+//
+// MEDICAL SUPERVISOR
+// ============================================================
+
+function StandardLogin({
+  role,
+  onSuccess,
+  onBack,
+}) {
+
+  const { login } = useAuth();
+
+
+  const [
+    username,
+    setUsername,
+  ] = useState("");
+
+
+  const [
+    password,
+    setPassword,
+  ] = useState("");
+
+  const [
+    showPassword,
+    setShowPassword,
+  ] = useState(false);
+
+
+  const [
+    error,
+    setError,
+  ] = useState("");
+
+
+  const [
+    loading,
+    setLoading,
+  ] = useState(false);
+
+
+  const meta =
+    ROLE_META[role];
+
+
+  // ==========================================================
+  // INVALID ROLE
+  // ==========================================================
+
+  if (!meta) {
+
+    return (
+
+      <div className="min-h-screen bg-[#FCFAF6] flex items-center justify-center px-6">
+
+        <div className="w-full max-w-[440px]">
+
+          <button
+            onClick={onBack}
+            className="flex items-center gap-1.5 text-[14px] text-[#445064] hover:text-[#0B6D2E] mb-6 transition-colors"
+          >
+
+            <ArrowLeft size={16} />
+
+            Back to home
+
+          </button>
+
+
+          <div className="bg-white rounded-2xl border border-[#E8E2D8] shadow-sm p-8">
+
+            <h2 className="text-[24px] font-semibold text-[#1F3144]">
+              Invalid Portal
+            </h2>
+
+            <p className="text-[14px] text-[#445064] mt-2">
+              The selected portal is not configured correctly.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+    );
+  }
+
+
+  const Icon =
+    meta.icon;
+
+
+  // ==========================================================
+  // SUBMIT
+  // ==========================================================
+
+  const handleSubmit = async (event) => {
+
+    event.preventDefault();
+
+    setError("");
+    setLoading(true);
+
+
+    try {
+
+      const session =
+        await login(
+          username,
+          password,
+          role
+        );
+
+
+      onSuccess(session);
+
+    } catch (err) {
+
+      setError(
+        err?.message ||
+        "Login failed"
+      );
+
+    } finally {
+
+      setLoading(false);
+
+    }
+  };
+
+
+  // ==========================================================
+  // RENDER
+  // ==========================================================
+
+  return (
+    <div className="supervisor-login-page">
+      <img
+        className="supervisor-login-project-logo"
+        src={emblem}
+        alt="Karna Suraksha logo"
+      />
+
+      <section className="supervisor-login-hero" aria-label="Medical supervisor portal">
+        <header className="supervisor-login-brand">
+          <img src={emblem} alt="" className="supervisor-login-emblem" />
+          <div>
+            <strong>Karna Suraksha</strong>
+            <span>Hyperlocal Disease Surveillance</span>
+          </div>
+        </header>
+
+        <div className="supervisor-login-tagline">Healthy Karnataka. Healthier Tomorrow.</div>
+
+        <div className="supervisor-login-intro">
+          <h1><span>Medical Supervisor</span><strong>Portal</strong></h1>
+          <i />
+          <p>Verify disease reports and<br />review agent issues.</p>
+        </div>
+
+        <div className="supervisor-login-features">
+          <div><ClipboardList aria-hidden="true" /><strong>Monitor<br />Reports</strong></div>
+          <div><ShieldCheck aria-hidden="true" /><strong>Ensure<br />Data Integrity</strong></div>
+          <div><UsersRound aria-hidden="true" /><strong>Support<br />Public Health</strong></div>
+        </div>
+
+        <img className="supervisor-login-pulse" src={supervisorPulse} alt="" />
+        <img className="supervisor-login-skyline" src={supervisorSkyline} alt="" />
+      </section>
+
+      <main className="supervisor-login-panel">
+        <div className="supervisor-login-card">
+          <div className="supervisor-login-icon">
+            <img src={supervisorCard} alt="" />
+          </div>
+          <h2>Medical Supervisor Portal</h2>
+          <i className="supervisor-login-heading-rule" />
+
+          <form onSubmit={handleSubmit} className="supervisor-login-form" noValidate>
+            <label htmlFor="supervisor-username">
+              <User size={20} aria-hidden="true" />
+              Username
+            </label>
+            <div className="supervisor-login-input">
+              <User size={20} aria-hidden="true" />
+              <input
+                id="supervisor-username"
+                type="text"
+                value={username}
+                onChange={(event) => setUsername(event.target.value)}
+                placeholder="Enter your username"
+                autoComplete="username"
+                disabled={loading}
+                required
+              />
+            </div>
+
+            <label htmlFor="supervisor-password">
+              <LockKeyhole size={20} aria-hidden="true" />
+              Password
+            </label>
+            <div className="supervisor-login-input">
+              <LockKeyhole size={20} aria-hidden="true" />
+              <input
+                id="supervisor-password"
+                type={showPassword ? "text" : "password"}
+                value={password}
+                onChange={(event) => setPassword(event.target.value)}
+                placeholder="Enter your password"
+                autoComplete="current-password"
+                disabled={loading}
+                required
+              />
+              <button
+                type="button"
+                className="supervisor-login-password-toggle"
+                onClick={() => setShowPassword((previous) => !previous)}
+                aria-label={showPassword ? "Hide password" : "Show password"}
+                disabled={loading}
+              >
+                {showPassword ? <EyeOff size={20} /> : <Eye size={20} />}
+              </button>
+            </div>
+
+            {error && <div className="supervisor-login-error" role="alert">{error}</div>}
+
+            <button className="supervisor-login-submit" type="submit" disabled={loading}>
+              {loading ? <Loader2 size={21} className="supervisor-login-spinner" /> : <LogIn size={22} />}
+              <span>{loading ? "Logging in..." : "Log In"}</span>
+            </button>
+          </form>
+
+          <button className="supervisor-login-secure" type="button" onClick={onBack} disabled={loading}>
+            <ArrowLeft size={17} /><span>Back to home</span>
+          </button>
+        </div>
+      </main>
+    </div>
+  );
+}

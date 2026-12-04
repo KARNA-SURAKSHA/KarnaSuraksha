@@ -1,0 +1,243 @@
+{
+  "generated_at": "2026-11-26T14:18:36.195944",
+  "total_documents": 29,
+  "counts_by_class": {
+    "official_government": 2,
+    "official_international": 1,
+    "educational_draft": 26
+  },
+  "documents": [
+    {
+      "document_id": "DOC001",
+      "document_title": "NCVBDC Dengue Clinical Management Guidelines 2023",
+      "provenance_class": "official_government",
+      "provenance_label": "Official Government Publication",
+      "publisher_or_source": "National Centre for Vector Borne Diseases Control (NCVBDC), Ministry of Health and Family Welfare, Government of India",
+      "document_type": "Official Clinical Guidelines"
+    },
+    {
+      "document_id": "DOC002",
+      "document_title": "WHO World Malaria Report 2024",
+      "provenance_class": "official_international",
+      "provenance_label": "Official International Public-Health Publication",
+      "publisher_or_source": "World Health Organization (WHO)",
+      "document_type": "Official Annual Report"
+    },
+    {
+      "document_id": "DOC003",
+      "document_title": "Chikungunya Clinical Management Guidelines",
+      "provenance_class": "educational_draft",
+      "provenance_label": "Educational Awareness Document (Not Official WHO/Government)",
+      "publisher_or_source": "Not identifiable from filename alone",
+      "document_type": "Educational Document"
+    },
+    {
+      "document_id": "DOC004",
+      "document_title": "Influenza Clinical Management Guidelines",
+      "provenance_class": "educational_draft",
+      "provenance_label": "Educational Awareness Document (Not Official WHO/Government)",
+      "publisher_or_source": "Not identifiable from filename alone",
+      "document_type": "Educational Document"
+    },
+    {
+      "document_id": "DOC005",
+      "document_title": "Tuberculosis NTEP Guidelines",
+      "provenance_class": "educational_draft",
+      "provenance_label": "Educational Awareness Document (Not Official WHO/Government)",
+      "publisher_or_source": "Not identifiable from filename alone",
+      "document_type": "Educational Document"
+    },
+    {
+      "document_id": "DOC006",
+      "document_title": "COVID-19 Clinical Management Guidelines",
+      "provenance_class": "educational_draft",
+      "provenance_label": "Educational Awareness Document (Not Official WHO/Government)",
+      "publisher_or_source": "Not identifiable from filename alone",
+      "document_type": "Educational Document"
+    },
+    {
+      "document_id": "DOC007",
+      "document_title": "Typhoid Clinical Management and Prevention Guidelines",
+      "provenance_class": "educational_draft",
+      "provenance_label": "Educational Awareness Document (Not Official WHO/Government)",
+      "publisher_or_source": "Not identifiable from filename alone",
+      "document_type": "Educational Document"
+    },
+    {
+      "document_id": "DOC008",
+      "document_title": "Common Symptoms and Warning Signs",
+      "provenance_class": "educational_draft",
+      "provenance_label": "Educational Awareness Document (Not Official WHO/Government)",
+      "publisher_or_source": "Not identifiable from filename alone",
+      "document_type": "Educational Document"
+    },
+    {
+      "document_id": "DOC009",
+      "document_title": "Emergency Symptoms and When to Seek Medical Care",
+      "provenance_class": "educational_draft",
+      "provenance_label": "Educational Awareness Document (Not Official WHO/Government)",
+      "publisher_or_source": "Not identifiable from filename alone",
+      "document_type": "Educational Document"
+    },
+    {
+      "document_id": "DOC010",
+      "document_title": "Mosquito Control and Vector Borne Disease Prevention",
+      "provenance_class": "educational_draft",
+      "provenance_label": "Educational Awareness Document (Not Official WHO/Government)",
+      "publisher_or_source": "Not identifiable from filename alone",
+      "document_type": "Educational Document"
+    },
+    {
+      "document_id": "DOC011",
+      "document_title": "Safe Drinking Water and Food Hygiene",
+      "provenance_class": "educational_draft",
+      "provenance_label": "Educational Awareness Document (Not Official WHO/Government)",
+      "publisher_or_source": "Not identifiable from filename alone",
+      "document_type": "Educational Document"
+    },
+    {
+      "document_id": "DOC012",
+      "document_title": "Handwashing Personal Hygiene and Sanitation",
+      "provenance_class": "educational_draft",
+      "provenance_label": "Educational Awareness Document (Not Official WHO/Government)",
+      "publisher_or_source": "Not identifiable from filename alone",
+      "document_type": "Educational Document"
+    },
+    {
+      "document_id": "DOC013",
+      "document_title": "General Infectious Disease Prevention",
+      "provenance_class": "educational_draft",
+      "provenance_label": "Educational Awareness Document (Not Official WHO/Government)",
+      "publisher_or_source": "Not identifiable from filename alone",
+      "document_type": "Educational Document"
+    },
+    {
+      "document_id": "DOC014",
+      "document_title": "Respiratory Infection Prevention and Community Protection",
+      "provenance_class": "educational_draft",
+      "provenance_label": "Educational Awareness Document (Not Official WHO/Government)",
+      "publisher_or_source": "Not identifiable from filename alone",
+      "document_type": "Educational Document"
+    },
+    {
+      "document_id": "DOC015",
+      "document_title": "Community Health Surveillance and Disease Reporting",
+      "provenance_class": "educational_draft",
+      "provenance_label": "Educational Awareness Document (Not Official WHO/Government)",
+      "publisher_or_source": "Not identifiable from filename alone",
+      "document_type": "Educational Document"
+    },
+    {
+      "document_id": "DOC016",
+      "document_title": "Health Education and Community Participation",
+      "provenance_class": "educational_draft",
+      "provenance_label": "Educational Awareness Document (Not Official WHO/Government)",
+      "publisher_or_source": "Not identifiable from filename alone",
+      "document_type": "Educational Document"
+    },
+    {
+      "document_id": "DOC017",
+      "document_title": "Rural Health Awareness and Primary Healthcare",
+      "provenance_class": "educational_draft",
+      "provenance_label": "Educational Awareness Document (Not Official WHO/Government)",
+      "publisher_or_source": "Not identifiable from filename alone",
+      "document_type": "Educational Document"
+    },
+    {
+      "document_id": "DOC018",
+      "document_title": "Seasonal Diseases and Community Health Preparedness",
+      "provenance_class": "educational_draft",
+      "provenance_label": "Educational Awareness Document (Not Official WHO/Government)",
+      "publisher_or_source": "Not identifiable from filename alone",
+      "document_type": "Educational Document"
+    },
+    {
+      "document_id": "DOC019",
+      "document_title": "Public Health Emergency Preparedness and Response",
+      "provenance_class": "educational_draft",
+      "provenance_label": "Educational Awareness Document (Not Official WHO/Government)",
+      "publisher_or_source": "Not identifiable from filename alone",
+      "document_type": "Educational Document"
+    },
+    {
+      "document_id": "DOC020",
+      "document_title": "NHM RMNCH+A Strategy",
+      "provenance_class": "official_government",
+      "provenance_label": "Official Government Publication",
+      "publisher_or_source": "National Health Mission (NHM), Ministry of Health and Family Welfare, Government of India",
+      "document_type": "Official Reference Document"
+    },
+    {
+      "document_id": "DOC021",
+      "document_title": "General Health and Wellness Awareness",
+      "provenance_class": "educational_draft",
+      "provenance_label": "Educational Awareness Document (Not Official WHO/Government)",
+      "publisher_or_source": "Not identifiable from filename alone",
+      "document_type": "Educational Document"
+    },
+    {
+      "document_id": "DOC022",
+      "document_title": "Maternal and Child Health Awareness",
+      "provenance_class": "educational_draft",
+      "provenance_label": "Educational Awareness Document (Not Official WHO/Government)",
+      "publisher_or_source": "Not identifiable from filename alone",
+      "document_type": "Educational Document"
+    },
+    {
+      "document_id": "DOC023",
+      "document_title": "First Aid and Basic Health Safety Awareness",
+      "provenance_class": "educational_draft",
+      "provenance_label": "Educational Awareness Document (Not Official WHO/Government)",
+      "publisher_or_source": "Not identifiable from filename alone",
+      "document_type": "Educational Document"
+    },
+    {
+      "document_id": "DOC024",
+      "document_title": "Common Health Screening and Preventive Checkups",
+      "provenance_class": "educational_draft",
+      "provenance_label": "Educational Awareness Document (Not Official WHO/Government)",
+      "publisher_or_source": "Not identifiable from filename alone",
+      "document_type": "Educational Document"
+    },
+    {
+      "document_id": "DOC025",
+      "document_title": "Nutrition and Healthy Eating Guidelines",
+      "provenance_class": "educational_draft",
+      "provenance_label": "Educational Awareness Document (Not Official WHO/Government)",
+      "publisher_or_source": "Not identifiable from filename alone",
+      "document_type": "Educational Document"
+    },
+    {
+      "document_id": "DOC026",
+      "document_title": "Healthy Lifestyle and Physical Activity Guidelines",
+      "provenance_class": "educational_draft",
+      "provenance_label": "Educational Awareness Document (Not Official WHO/Government)",
+      "publisher_or_source": "Not identifiable from filename alone",
+      "document_type": "Educational Document"
+    },
+    {
+      "document_id": "DOC027",
+      "document_title": "Oral Health and Dental Hygiene Awareness",
+      "provenance_class": "educational_draft",
+      "provenance_label": "Educational Awareness Document (Not Official WHO/Government)",
+      "publisher_or_source": "Not identifiable from filename alone",
+      "document_type": "Educational Document"
+    },
+    {
+      "document_id": "DOC028",
+      "document_title": "Common Non-Communicable Diseases and Prevention",
+      "provenance_class": "educational_draft",
+      "provenance_label": "Educational Awareness Document (Not Official WHO/Government)",
+      "publisher_or_source": "Not identifiable from filename alone",
+      "document_type": "Educational Document"
+    },
+    {
+      "document_id": "DOC029",
+      "document_title": "Communicable and Non-Communicable Disease Differences",
+      "provenance_class": "educational_draft",
+      "provenance_label": "Educational Awareness Document (Not Official WHO/Government)",
+      "publisher_or_source": "Not identifiable from filename alone",
+      "document_type": "Educational Document"
+    }
+  ]
+}

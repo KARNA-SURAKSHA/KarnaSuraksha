@@ -1,0 +1,464 @@
+DOCUMENT ID  : DOC023
+TITLE        : First Aid and Basic Health Safety Awareness
+FILENAME     : First_Aid_and_Basic_Health_Safety_Awareness.pdf
+FILE PATH    : original_documents/general_health/First_Aid_and_Basic_Health_Safety_Awareness.pdf
+TOTAL PAGES  : 8
+PAGES OK     : 8
+CHAR COUNT   : 12072
+METHOD       : PyMuPDF
+STATUS       : SUCCESS
+
+================================================================================
+
+[Page 1]
+First Aid and Basic Health Safety Awareness
+
+1. Introduction
+
+First aid refers to the immediate assistance provided to a person who is injured or suddenly becomes
+ill before professional medical help arrives.
+
+Basic first-aid awareness can help people respond safely during emergencies, prevent further harm
+and seek appropriate medical assistance.
+
+First aid does not replace professional medical treatment.
+
+2. Basic Principles of First Aid
+
+When responding to an emergency, remember the following principles:
+
+    •   Stay calm and assess the situation.
+
+    •   Check whether the surrounding area is safe.
+
+    •   Protect yourself and the affected person from further danger.
+
+    •   Call for emergency medical assistance when necessary.
+
+    •   Avoid unnecessary movement of an injured person.
+
+    •  Do not give food, drinks or medicines to an unconscious person.
+
+    •   Provide only first aid that you are trained to perform.
+
+    •   Follow instructions from emergency service personnel.
+
+In India, call 112 for emergency assistance.
+
+3. Checking an Emergency Situation
+
+Before approaching an injured or ill person:
+
+    1.  Check for dangers such as traffic, fire, electricity or falling objects.
+
+    2.  Make sure it is safe to approach.
+
+    3.  Check whether the person responds when spoken to.
+
+    4.  Observe whether the person is breathing normally.
+
+    5.  Call emergency services if the person is unresponsive, not breathing normally or seriously
+        injured.
+
+    6.  Follow the instructions provided by emergency responders.
+
+If the person is unconscious but breathing normally, and there is no suspected spinal injury, place
+them in the recovery position if you know how to do so. Continue monitoring their breathing.
+
+If a spinal injury is suspected, avoid unnecessary movement and follow emergency responders'
+instructions.
+
+4. First Aid for Bleeding
+
+External bleeding may occur because of cuts, wounds or injuries.
+
+[Page 2]
+Basic precautions
+
+    •   Ensure the area is safe.
+
+    •  Use disposable gloves or another suitable barrier if available.
+
+    •   Apply firm, direct pressure to the wound using clean cloth or sterile dressing.
+
+    •   Maintain pressure while seeking medical assistance.
+
+    •  Do not repeatedly remove the dressing to check the wound.
+
+    •   Seek urgent medical attention for heavy, uncontrolled or deep bleeding.
+
+Do not remove deeply embedded objects from a wound. Apply pressure around the object and seek
+emergency assistance.
+
+5. First Aid for Burns
+
+Burns may result from heat, hot liquids, chemicals or electricity.
+
+Basic first aid for minor thermal burns
+
+    •  Move away from the source of heat.
+
+    •   Cool the affected area under cool running water for 20 minutes.
+
+    •  Remove jewellery or loose clothing near the burn if it is not stuck to the skin.
+
+    •   Cover the burn loosely with a clean, non-fluffy dressing or suitable covering.
+
+    •   Seek medical attention for serious or extensive burns.
+
+Important precautions
+
+    •  Do not apply ice directly to the burn.
+
+    •  Do not apply toothpaste, oil, butter or other household substances.
+
+    •  Do not burst blisters.
+
+    •  Do not remove clothing stuck to the burned area.
+
+Burns involving the face, hands, genitals, major joints, large areas of the body or suspected deep
+tissue damage require urgent medical assessment.
+
+Chemical and electrical burns also require immediate medical evaluation.
+
+6. First Aid for Fractures and Suspected Bone Injuries
+
+A fracture is a break or crack in a bone.
+
+Possible signs
+
+    •   Severe pain.
+
+    •   Swelling.
+
+    •   Bruising.
+
+    •   Difficulty moving the affected area.
+
+[Page 3]
+    •   Unusual shape or position of a limb.
+
+Basic precautions
+
+    •  Keep the injured person still and comfortable.
+
+    •   Support the injured area in the position found.
+
+    •   Avoid attempting to straighten the injured limb.
+
+    •  Do not push exposed bone back into the body.
+
+    •   Seek medical assistance promptly.
+
+If a serious injury is suspected, avoid moving the person unless there is immediate danger.
+
+7. First Aid for Fainting
+
+Fainting is a temporary loss of consciousness that may occur for several reasons.
+
+Basic response
+
+    •   Help the person lie down safely.
+
+    •    If there is no injury or breathing difficulty, raise the legs slightly when appropriate.
+
+    •   Loosen tight clothing.
+
+    •   Allow fresh air.
+
+    •   Monitor breathing and responsiveness.
+
+    •   Seek medical assistance if recovery is not quick, the person is injured or symptoms recur.
+
+If the person does not regain consciousness promptly, has abnormal breathing or develops other
+serious symptoms, call emergency services.
+
+Never give food or water to an unconscious person.
+
+8. First Aid for Choking
+
+Choking occurs when an object blocks the airway and interferes with breathing.
+
+Warning signs
+
+    •   Difficulty breathing.
+
+    •   Inability to speak or cough effectively.
+
+    •  Weak or silent coughing.
+
+    •   Holding the throat.
+
+    •   Bluish or pale skin.
+
+Severe choking is a medical emergency.
+
+Basic response
+
+    •   Encourage a person with mild choking to cough.
+
+[Page 4]
+    •    If choking is severe, call emergency services.
+
+    •   Provide age-appropriate choking first aid only if trained.
+
+    •    If the person becomes unconscious, begin CPR if trained and follow emergency dispatcher
+        instructions.
+
+Do not blindly put your fingers into the mouth to remove an object.
+
+First-aid techniques differ for adults, children and infants. Training from a recognised first-aid
+provider is recommended.
+
+9. First Aid for Heat-Related Illness
+
+Prolonged exposure to high temperatures can cause heat-related illness.
+
+Possible signs of heat exhaustion
+
+    •  Heavy sweating.
+
+    •  Weakness or tiredness.
+
+    •   Dizziness.
+
+    •   Headache.
+
+    •   Nausea.
+
+    •  Muscle cramps.
+
+Basic response
+
+    •  Move the person to a cooler or shaded area.
+
+    •   Help them rest.
+
+    •   Loosen unnecessary clothing.
+
+    •   Cool the body with cool water or wet cloths.
+
+    •    If fully alert and able to swallow, offer safe drinking water.
+
+Heatstroke warning signs
+
+Heatstroke is a life-threatening emergency. Warning signs may include:
+
+    •   Confusion or unusual behaviour.
+
+    •   Seizures.
+
+    •   Loss of consciousness.
+
+    •   Very high body temperature.
+
+    •   Severe weakness or collapse.
+
+Call emergency services immediately and begin rapid cooling while waiting for help. Do not give
+fluids to a person who is confused or unconscious.
+
+10. First Aid for Animal Bites
+
+[Page 5]
+Animal bites can cause injuries and may expose a person to infections such as rabies.
+
+Immediate precautions
+
+    •  Wash the wound thoroughly with soap and running water for approximately 15 minutes.
+
+    •   Seek medical attention immediately.
+
+    •   Inform the healthcare professional about the animal and the circumstances of the bite.
+
+    •   Follow medical advice regarding rabies prevention and other necessary care.
+
+Do not ignore bites or scratches from unfamiliar animals, even when the wound appears small.
+
+11. First Aid for Snakebites
+
+Snakebites require urgent medical evaluation.
+
+Basic precautions
+
+    •  Move away from the snake.
+
+    •  Keep the affected person calm and still.
+
+    •   Immobilise the bitten limb as much as possible.
+
+    •  Remove tight jewellery or items near the bite before swelling develops.
+
+    •   Arrange immediate transport to a healthcare facility.
+
+Avoid the following
+
+    •  Do not cut the wound.
+
+    •  Do not attempt to suck out venom.
+
+    •  Do not apply a tight tourniquet.
+
+    •  Do not apply ice.
+
+    •  Do not attempt to catch or kill the snake.
+
+    •  Do not delay medical care while trying traditional remedies.
+
+12. First Aid for Suspected Poisoning
+
+Poisoning can occur through swallowing, inhaling or contact with harmful substances.
+
+Basic response
+
+    •  Move the person away from the source if it is safe to do so.
+
+    •   Avoid direct contact with the harmful substance.
+
+    •   Seek emergency medical or poison-related professional advice immediately.
+
+    •  Keep the product container or label available for healthcare professionals if safe.
+
+    •   Follow professional instructions.
+
+[Page 6]
+Do not induce vomiting or give food, drinks or home remedies unless specifically instructed by a
+qualified professional.
+
+13. Cardiopulmonary Resuscitation (CPR) Awareness
+
+CPR is an emergency procedure used when a person is unresponsive and not breathing normally.
+
+General emergency response
+
+    •   Check the area for safety.
+
+    •   Check responsiveness and normal breathing.
+
+    •   Call emergency services immediately.
+
+    •   Ask someone to bring an automated external defibrillator (AED), if available.
+
+    •   Start CPR if trained, following recognised first-aid guidance and emergency dispatcher
+        instructions.
+
+    •  Use an AED as soon as it becomes available and follow its voice instructions.
+
+Formal CPR training is strongly recommended because correct techniques differ according to age and
+circumstances.
+
+14. Maintaining a Basic First-Aid Kit
+
+A basic first-aid kit can help manage minor injuries until professional care is available.
+
+Common items include:
+
+    •   Adhesive bandages.
+
+    •   Sterile gauze dressings.
+
+    •   Roller bandages.
+
+    •   Medical adhesive tape.
+
+    •   Disposable gloves.
+
+    •   Antiseptic wipes.
+
+    •   Scissors.
+
+    •   Tweezers.
+
+    •   Digital thermometer.
+
+    •  Emergency contact information.
+
+Check the kit regularly and replace expired, damaged or used items.
+
+Medicines should be stored securely and used only according to appropriate medical advice.
+
+15. Preventing Common Accidents
+
+Many injuries can be prevented through simple safety measures.
+
+At home
+
+[Page 7]
+    •  Keep floors dry and free from obstacles.
+
+    •   Store chemicals and medicines away from children.
+
+    •  Keep electrical equipment in safe condition.
+
+    •  Use caution around hot liquids and cooking equipment.
+
+    •    Install suitable safety measures where necessary.
+
+On roads
+
+    •  Wear appropriate helmets on two-wheelers.
+
+    •  Use seat belts in vehicles.
+
+    •   Follow traffic rules.
+
+    •   Avoid distracted driving.
+
+    •  Use designated pedestrian crossings.
+
+At workplaces and public places
+
+    •   Follow safety instructions.
+
+    •  Use appropriate protective equipment.
+
+    •   Maintain clean and safe surroundings.
+
+    •   Report dangerous conditions.
+
+    •   Ensure emergency exits are accessible.
+
+16. Role of Community Health Awareness
+
+Community awareness can improve emergency preparedness and reduce preventable injuries.
+
+Important activities include:
+
+    •   Conducting basic first-aid awareness programmes.
+
+    •   Encouraging recognised first-aid and CPR training.
+
+    •   Sharing emergency contact information.
+
+    •   Promoting road safety.
+
+    •   Educating families about home accident prevention.
+
+    •   Encouraging access to nearby healthcare facilities.
+
+    •   Promoting safe storage of medicines and chemicals.
+
+17. Key Health Messages
+
+    •   Ensure the scene is safe before providing assistance.
+
+    •   Call emergency services for serious injuries or medical emergencies.
+
+    •  Do not give food or water to an unconscious person.
+
+[Page 8]
+    •   Seek prompt medical care for animal bites and snakebites.
+
+    •   Never use unverified home remedies for serious injuries.
+
+    •   Learn CPR and first aid through recognised training.
+
+    •  Keep a properly maintained first-aid kit.
+
+    •   Prevention and early response can reduce the consequences of accidents.
+
+18. Disclaimer
+
+This document provides general first-aid and health safety awareness information. It is not a
+substitute for recognised first-aid training, emergency medical services or professional healthcare.
+First-aid procedures may vary depending on age, injury and circumstances. In serious emergencies,
+contact emergency services and follow the instructions of trained professionals.

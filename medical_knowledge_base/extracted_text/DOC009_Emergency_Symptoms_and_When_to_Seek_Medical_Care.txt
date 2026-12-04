@@ -1,0 +1,294 @@
+DOCUMENT ID  : DOC009
+TITLE        : Emergency Symptoms and When to Seek Medical Care
+FILENAME     : Emergency_Symptoms_and_When_to_Seek_Medical_Care.pdf
+FILE PATH    : original_documents/symptoms_and_warning_signs/Emergency_Symptoms_and_When_to_Seek_Medical_Care.pdf
+TOTAL PAGES  : 5
+PAGES OK     : 5
+CHAR COUNT   : 6909
+METHOD       : PyMuPDF
+STATUS       : SUCCESS
+
+================================================================================
+
+[Page 1]
+EMERGENCY SYMPTOMS AND WHEN TO SEEK MEDICAL CARE
+
+Community Health Awareness and Emergency Recognition Guide
+
+Project: KarnaSuraksha – Community Health Surveillance System
+Category: Symptoms and Warning Signs
+Document Type: General Health Awareness and Educational Reference
+Version: 1.0
+
+1. Introduction
+
+Recognizing emergency symptoms is essential for preventing serious health complications.
+
+Some illnesses begin with mild symptoms but may become severe if medical attention is delayed.
+
+This document explains common warning signs, situations requiring medical consultation and
+symptoms that require immediate emergency care.
+
+It is intended to improve public awareness and encourage timely healthcare access.
+
+2. Levels of Medical Attention
+
+Level 1: Routine Medical Consultation
+
+Consult a healthcare professional when experiencing:
+
+    •   Mild fever.
+
+    •   Persistent headache.
+
+    •   Mild cough or sore throat.
+
+    •  Reduced appetite.
+
+    •   Mild body pain.
+
+    •  Symptoms that do not improve.
+
+Level 2: Prompt Medical Assessment
+
+Seek medical assessment as soon as possible for:
+
+    •   Persistent or worsening fever.
+
+    •   Repeated vomiting.
+
+    •   Persistent diarrhoea.
+
+    •   Signs of dehydration.
+
+    •   Unexplained weight loss.
+
+    •  Cough lasting two weeks or longer.
+
+    •   Fever accompanied by a skin rash.
+
+    •   Severe or persistent abdominal discomfort.
+
+[Page 2]
+Level 3: Emergency Medical Care
+
+Seek immediate emergency medical attention for:
+
+    •   Severe difficulty breathing.
+
+    •   Persistent chest pain or pressure.
+
+    •   Severe bleeding.
+
+    •   Loss of consciousness.
+
+    •   Seizures.
+
+    •   Confusion or inability to respond normally.
+
+    •   Severe dehydration with collapse or extreme drowsiness.
+
+    •   Severe abdominal pain accompanied by signs of serious illness.
+
+Do not delay emergency care while attempting self-diagnosis.
+
+3. Emergency Warning Signs Associated with Fever
+
+Fever can occur in several infectious diseases, including dengue, malaria, typhoid and influenza.
+
+Warning signs include:
+
+    •   Fever with severe abdominal pain.
+
+    •   Persistent vomiting.
+
+    •   Unusual bleeding.
+
+    •   Severe weakness.
+
+    •   Confusion.
+
+    •   Difficulty breathing.
+
+    •   Seizures.
+
+People experiencing these symptoms should receive appropriate medical assessment.
+
+4. Emergency Warning Signs Associated with Dengue
+
+Dengue can sometimes progress to severe illness.
+
+Important warning signs include:
+
+    •   Severe abdominal pain or tenderness.
+
+    •   Persistent vomiting.
+
+    •   Bleeding from the nose or gums.
+
+    •   Blood in vomit or stools.
+
+    •   Unusual tiredness or restlessness.
+
+    •   Difficulty breathing.
+
+[Page 3]
+    •   Cold or clammy skin.
+
+These symptoms require urgent medical assessment.
+
+5. Emergency Warning Signs Associated with Respiratory Illnesses
+
+Respiratory infections such as influenza and COVID-19 may cause complications.
+
+Warning signs include:
+
+    •   Difficulty breathing.
+
+    •   Persistent chest pain or pressure.
+
+    •   Bluish or pale lips or skin.
+
+    •   Confusion.
+
+    •   Severe weakness.
+
+    •   Inability to stay awake.
+
+Seek emergency medical care when these symptoms occur.
+
+6. Emergency Warning Signs Associated with Gastrointestinal Illnesses
+
+Infections affecting the digestive system may cause diarrhoea, vomiting and dehydration.
+
+Warning signs include:
+
+    •   Blood in stools.
+
+    •   Severe abdominal pain.
+
+    •   Repeated vomiting.
+
+    •   Inability to drink fluids.
+
+    •   Very little or no urine.
+
+    •   Fainting or confusion.
+
+Severe dehydration can become life-threatening and requires immediate medical care.
+
+7. Emergency Warning Signs in Children
+
+Children may not always communicate their symptoms clearly.
+
+Caregivers should seek urgent medical assessment if a child experiences:
+
+    •   Difficulty breathing.
+
+    •   Convulsions or seizures.
+
+    •   Unusual difficulty waking.
+
+    •   Inability to drink or breastfeed.
+
+    •   Signs of severe dehydration.
+
+    •   Bluish lips or skin.
+
+[Page 4]
+    •   Unusual weakness or reduced responsiveness.
+
+Very young infants with fever require prompt medical assessment.
+
+8. Emergency Warning Signs in Older Adults
+
+Older adults may experience serious infections with less obvious symptoms.
+
+Warning signs may include:
+
+    •  Sudden confusion.
+
+    •   Unusual drowsiness.
+
+    •   Severe weakness.
+
+    •   Difficulty breathing.
+
+    •  Reduced food or fluid intake.
+
+    •  Sudden deterioration in general condition.
+
+    •   Falls or fainting associated with illness.
+
+Seek prompt medical attention when these symptoms develop.
+
+9. What to Do During a Medical Emergency
+
+When someone experiences serious warning signs:
+
+    1.  Contact local emergency medical services or arrange immediate transport to an appropriate
+        healthcare facility.
+
+    2.  Do not leave the affected person alone.
+
+    3.  Keep the person as comfortable as possible.
+
+    4.  Do not force food, water or oral medicines if the person is unconscious or unable to swallow
+         safely.
+
+    5.  Follow emergency personnel instructions.
+
+    6.  Share relevant medical history and current medicines with healthcare professionals.
+
+In India, emergency assistance can be requested through the national emergency number 112.
+Ambulance availability and response may vary by location.
+
+10. What Should Be Avoided?
+
+    •  Do not rely on self-diagnosis.
+
+    •  Do not delay medical attention when emergency symptoms occur.
+
+    •  Do not use leftover prescription medicines.
+
+    •  Do not take antibiotics without medical advice.
+
+    •  Do not ignore worsening symptoms.
+
+    •  Do not attempt to manage severe illness using home remedies alone.
+
+[Page 5]
+11. Community Health Awareness
+
+Community members can help prevent avoidable complications by:
+
+    •   Recognizing emergency warning signs.
+
+    •   Encouraging early healthcare consultation.
+
+    •   Helping vulnerable individuals access medical facilities.
+
+    •   Sharing accurate health information.
+
+    •   Reporting suspected disease clusters to appropriate health authorities.
+
+    •   Supporting community health education programmes.
+
+In remote communities, planning access to nearby healthcare facilities and emergency transport is
+particularly important.
+
+12. Key Takeaways
+
+    •  Not all symptoms require emergency treatment, but serious warning signs should never be
+        ignored.
+
+    •   Difficulty breathing, severe bleeding, seizures and loss of consciousness require immediate
+       medical attention.
+
+    •   Persistent fever, vomiting and dehydration require appropriate assessment.
+
+    •   Children and older adults may need additional attention.
+
+    •   Early medical intervention can reduce the risk of complications.
+
+    •  Community awareness helps people recognize when and where to seek care.

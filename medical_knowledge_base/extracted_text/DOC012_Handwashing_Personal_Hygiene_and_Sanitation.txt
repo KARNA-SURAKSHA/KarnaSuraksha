@@ -1,0 +1,283 @@
+DOCUMENT ID  : DOC012
+TITLE        : Handwashing Personal Hygiene and Sanitation
+FILENAME     : Handwashing_Personal_Hygiene_and_Sanitation.pdf
+FILE PATH    : original_documents/prevention_and_precautions/Handwashing_Personal_Hygiene_and_Sanitation.pdf
+TOTAL PAGES  : 5
+PAGES OK     : 5
+CHAR COUNT   : 6879
+METHOD       : PyMuPDF
+STATUS       : SUCCESS
+
+================================================================================
+
+[Page 1]
+Handwashing, Personal Hygiene and Community Sanitation
+
+1. Introduction
+
+Personal hygiene and proper sanitation are essential for protecting individuals and communities from
+infectious diseases.
+
+Germs can spread through contaminated hands, surfaces, food, water and respiratory droplets.
+Simple daily hygiene practices can reduce the spread of many infections.
+
+Handwashing, safe sanitation, proper waste disposal and clean surroundings are important public
+health measures.
+
+2. Importance of Handwashing
+
+Hands frequently come into contact with objects and surfaces that may contain disease-causing
+microorganisms.
+
+Touching the eyes, nose, mouth or food with unwashed hands can transfer germs into the body.
+
+Regular handwashing helps prevent the spread of:
+
+    •   Diarrhoeal diseases.
+
+    •   Typhoid.
+
+    •   Respiratory infections.
+
+    •  Some skin and eye infections.
+
+    •   Other communicable diseases that spread through contaminated hands.
+
+3. When to Wash Hands
+
+Wash hands with soap and clean water:
+
+    1.  Before preparing food.
+
+    2.  Before eating or feeding someone.
+
+    3.  After using the toilet.
+
+    4.  After cleaning a child or changing a diaper.
+
+    5.  After handling garbage or waste.
+
+    6.  After touching animals.
+
+    7.  After coughing, sneezing or blowing the nose.
+
+    8.  After returning home from public places.
+
+    9.  Before and after caring for someone who is sick.
+
+    10. Whenever hands are visibly dirty.
+
+4. Proper Handwashing Method
+
+Follow these steps:
+
+[Page 2]
+    1.  Wet hands with clean running water.
+
+    2.  Apply enough soap to cover all hand surfaces.
+
+    3.  Rub palms together.
+
+    4.  Rub the back of each hand.
+
+    5.  Clean between fingers.
+
+    6.  Rub the backs of fingers and thumbs.
+
+    7.  Clean around fingernails and fingertips.
+
+    8.  Rinse thoroughly with clean water.
+
+    9.  Dry hands using a clean towel or suitable air-drying method.
+
+The entire process should take approximately 40–60 seconds.
+
+5. Hand Sanitizer
+
+Alcohol-based hand sanitizer can be used when soap and water are not readily available.
+
+Important precautions:
+
+    •  Use a sanitizer containing at least 60% alcohol.
+
+    •   Apply enough product to cover all hand surfaces.
+
+    •  Rub hands until completely dry.
+
+    •  Keep sanitizer away from flames and heat.
+
+    •   Store it safely away from young children.
+
+    •  Do not swallow sanitizer.
+
+Soap and water are preferred when hands are visibly dirty or greasy.
+
+6. Personal Hygiene Practices
+
+Good personal hygiene includes:
+
+    •   Bathing regularly.
+
+    •   Wearing clean clothes.
+
+    •   Keeping fingernails short and clean.
+
+    •  Washing hands regularly.
+
+    •   Maintaining oral hygiene.
+
+    •   Keeping wounds clean and covered.
+
+    •   Avoiding the sharing of personal items such as towels and toothbrushes.
+
+    •   Maintaining menstrual hygiene with clean materials and safe disposal practices.
+
+These practices help maintain health and reduce the risk of certain infections.
+
+[Page 3]
+7. Respiratory Hygiene
+
+Respiratory infections can spread through droplets and particles released when an infected person
+coughs, sneezes or talks.
+
+Follow these precautions:
+
+    •   Cover the mouth and nose with a tissue or bent elbow when coughing or sneezing.
+
+    •   Dispose of used tissues safely.
+
+    •  Wash hands after coughing, sneezing or blowing the nose.
+
+    •   Avoid touching the eyes, nose and mouth with unwashed hands.
+
+    •   Maintain good ventilation indoors.
+
+    •   Consider wearing a well-fitting mask when ill or when recommended by healthcare
+        authorities.
+
+    •   Avoid close contact with others when experiencing symptoms of a contagious respiratory
+         infection.
+
+8. Household Sanitation
+
+Maintain a clean and hygienic home environment by:
+
+    •   Cleaning frequently touched surfaces regularly.
+
+    •   Keeping kitchens and toilets clean.
+
+    •   Disposing of household waste safely.
+
+    •   Keeping food and drinking water covered.
+
+    •   Maintaining proper drainage.
+
+    •   Preventing stagnant water accumulation.
+
+    •   Keeping animals away from food preparation areas.
+
+    •   Cleaning shared household items regularly.
+
+9. Community Sanitation
+
+Community sanitation requires cooperation among households, local authorities and health workers.
+
+Important activities include:
+
+    •   Proper collection and disposal of waste.
+
+    •   Maintaining clean public toilets.
+
+    •   Preventing open defecation.
+
+    •   Keeping public water sources protected.
+
+    •   Maintaining drainage systems.
+
+    •   Preventing sewage contamination.
+
+[Page 4]
+    •   Organizing community cleanliness activities.
+
+    •   Reporting sanitation problems to local authorities.
+
+10. Hygiene in Schools and Public Places
+
+Schools and public institutions should encourage:
+
+    •   Availability of clean water and soap.
+
+    •   Clean and usable toilets.
+
+    •   Regular cleaning of shared surfaces.
+
+    •   Safe disposal of waste.
+
+    •   Hygiene education for students.
+
+    •   Respiratory hygiene practices.
+
+    •  Awareness programmes about infectious diseases.
+
+Children should be encouraged to develop good hygiene habits from an early age.
+
+11. Common Hygiene Mistakes
+
+Avoid the following:
+
+    •  Washing hands with water alone when soap is available.
+
+    •   Skipping handwashing after using the toilet.
+
+    •   Sharing personal hygiene items.
+
+    •   Leaving food uncovered.
+
+    •   Allowing waste to accumulate.
+
+    •   Ignoring dirty or poorly maintained toilets.
+
+    •   Coughing or sneezing without covering the mouth and nose.
+
+    •   Touching the face frequently with unwashed hands.
+
+12. Role of Community Health Workers
+
+Community health workers can help improve hygiene awareness by:
+
+    •   Conducting handwashing demonstrations.
+
+    •   Educating households about sanitation.
+
+    •   Promoting safe drinking-water practices.
+
+    •   Identifying sanitation-related concerns.
+
+    •   Encouraging early reporting of illness.
+
+    •   Supporting school and community awareness programmes.
+
+13. Key Public Health Messages
+
+[Page 5]
+    •  Wash hands with soap at important times.
+
+    •   Maintain personal cleanliness.
+
+    •   Cover your mouth and nose when coughing or sneezing.
+
+    •  Keep homes, toilets and surroundings clean.
+
+    •   Dispose of waste safely.
+
+    •  Use clean water for drinking and food preparation.
+
+    •   Encourage good hygiene practices among children.
+
+    •  Community participation helps prevent infectious diseases.
+
+14. Important Disclaimer
+
+This document provides general health-awareness information about handwashing, personal hygiene
+and sanitation. It is not a substitute for professional medical advice, diagnosis or treatment. Follow
+recommendations from qualified healthcare professionals and local public health authorities.

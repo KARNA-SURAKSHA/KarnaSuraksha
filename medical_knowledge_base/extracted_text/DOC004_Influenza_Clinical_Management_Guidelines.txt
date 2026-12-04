@@ -1,0 +1,275 @@
+DOCUMENT ID  : DOC004
+TITLE        : Influenza Clinical Management Guidelines
+FILENAME     : Influenza_Clinical_Management_Guidelines.pdf
+FILE PATH    : original_documents/infectious_diseases/Influenza_Clinical_Management_Guidelines.pdf
+TOTAL PAGES  : 5
+PAGES OK     : 5
+CHAR COUNT   : 7154
+METHOD       : PyMuPDF
+STATUS       : SUCCESS
+
+================================================================================
+
+[Page 1]
+INFLUENZA (SEASONAL FLU)
+
+Clinical Overview, Symptoms, Prevention and Health Awareness
+
+Project: KarnaSuraksha – Community Health Surveillance System
+Category: Infectious Diseases
+Disease: Influenza
+Document Type: General Health Awareness and Educational Reference
+Version: 1.0
+
+1. Introduction
+
+Influenza, commonly known as seasonal flu, is an infectious respiratory illness caused by influenza
+viruses.
+
+It primarily affects the nose, throat and lungs. Influenza can affect people of all age groups and may
+cause mild to severe illness.
+
+Older adults, young children, pregnant women and individuals with certain underlying health
+conditions may be at increased risk of developing complications.
+
+Seasonal influenza occurs throughout the year in some regions, with periods of increased activity
+depending on geographical and climatic conditions.
+
+2. Causes and Transmission
+
+Influenza is caused by influenza viruses, mainly:
+
+    •   Influenza A viruses.
+
+    •   Influenza B viruses.
+
+The infection spreads mainly through respiratory droplets and particles released when an infected
+person coughs, sneezes, talks or breathes.
+
+Common transmission pathways include:
+
+    •   Close contact with an infected person.
+
+    •   Inhaling respiratory particles containing the virus.
+
+    •   Touching contaminated surfaces and subsequently touching the eyes, nose or mouth.
+
+An infected person may spread the virus even before they recognize that they are ill.
+
+3. Common Symptoms
+
+Symptoms usually develop relatively quickly after infection.
+
+Common symptoms include:
+
+    •   Fever or feeling feverish.
+
+    •   Cough.
+
+    •   Sore throat.
+
+[Page 2]
+    •  Runny or blocked nose.
+
+    •   Headache.
+
+    •  Muscle and body pain.
+
+    •    Chills.
+
+    •   Fatigue and weakness.
+
+    •  Sometimes vomiting and diarrhoea, particularly in children.
+
+Not everyone with influenza develops a fever.
+
+4. Warning Signs and Complications
+
+Influenza can sometimes lead to serious health complications, including pneumonia and worsening
+of existing medical conditions.
+
+Warning signs requiring urgent medical attention include:
+
+    •   Difficulty breathing or shortness of breath.
+
+    •   Persistent chest pain or pressure.
+
+    •   Confusion or unusual drowsiness.
+
+    •   Severe weakness or inability to perform normal activities.
+
+    •   Signs of severe dehydration.
+
+    •  Symptoms that improve but return with worsening fever or cough.
+
+In children, urgent warning signs may include:
+
+    •   Fast or difficult breathing.
+
+    •   Bluish lips or face.
+
+    •   Severe dehydration.
+
+    •   Unusual difficulty waking.
+
+    •   Seizures.
+
+Seek urgent medical care if these warning signs occur.
+
+5. Diagnosis
+
+Influenza is assessed by healthcare professionals based on symptoms, medical history and
+examination.
+
+Laboratory testing may be recommended when clinically necessary.
+
+Possible tests include:
+
+    •   Rapid influenza diagnostic tests.
+
+    •   Molecular tests such as RT-PCR.
+
+[Page 3]
+Not every patient requires laboratory confirmation. Testing decisions depend on clinical
+circumstances and local healthcare guidance.
+
+6. Clinical Management
+
+Most people with uncomplicated influenza recover with supportive care.
+
+General management may include:
+
+    •  Adequate rest.
+
+    •   Drinking sufficient fluids.
+
+    •   Monitoring fever and symptoms.
+
+    •   Following medical advice.
+
+    •   Avoiding close contact with others while ill.
+
+Antiviral medicines may be recommended by healthcare professionals for certain patients,
+particularly those at increased risk of complications or with severe illness.
+
+Antiviral treatment decisions should be made by a qualified healthcare professional.
+
+Safety precautions:
+
+    •  Do not take antibiotics for influenza unless a healthcare professional identifies a bacterial
+        infection requiring them.
+
+    •  Do not self-prescribe antiviral medicines.
+
+    •   Avoid giving aspirin to children or teenagers with suspected influenza unless specifically
+        directed by a healthcare professional.
+
+    •   Seek medical attention if symptoms worsen.
+
+7. Prevention and Precautions
+
+Respiratory Hygiene
+
+    •   Cover the mouth and nose when coughing or sneezing.
+
+    •  Use a tissue or the inside of the elbow.
+
+    •   Dispose of used tissues safely.
+
+    •  Wash hands regularly.
+
+Personal Hygiene
+
+    •  Wash hands with soap and water.
+
+    •   Avoid touching the eyes, nose and mouth with unwashed hands.
+
+    •  Keep frequently touched surfaces clean.
+
+Reducing Transmission
+
+    •   Avoid close contact with people who are sick.
+
+[Page 4]
+    •   Stay home when experiencing influenza-like symptoms where possible.
+
+    •   Maintain good ventilation in indoor spaces.
+
+    •   Follow local public-health recommendations.
+
+Community Prevention
+
+    •  Promote respiratory hygiene awareness.
+
+    •   Encourage timely medical consultation.
+
+    •   Support vaccination awareness.
+
+    •   Maintain clean and well-ventilated public spaces.
+
+8. Vaccination
+
+Seasonal influenza vaccines help reduce the risk of influenza infection and severe illness.
+
+Vaccination is particularly important for people at increased risk of complications.
+
+The composition of influenza vaccines may be updated periodically to address circulating virus
+strains.
+
+Consult a qualified healthcare professional about vaccine availability, eligibility and recommended
+timing.
+
+Vaccination does not guarantee complete protection, so preventive hygiene practices remain
+important.
+
+9. When Should You Visit a Healthcare Facility?
+
+Seek medical assessment when experiencing:
+
+    •   Persistent or worsening fever.
+
+    •  Cough accompanied by breathing difficulties.
+
+    •   Severe weakness.
+
+    •  Symptoms that worsen after initial improvement.
+
+    •   Influenza-like symptoms in individuals at increased risk of complications.
+
+Seek urgent care for breathing difficulties, chest pain, confusion, seizures or severe dehydration.
+
+10. Community Health Awareness
+
+Community participation is essential for reducing the spread of influenza.
+
+Recommended community-level measures include:
+
+    1.  Promoting handwashing and respiratory hygiene.
+
+    2.  Encouraging people with symptoms to avoid close contact with others.
+
+    3.  Improving ventilation in schools, workplaces and public facilities.
+
+    4.  Promoting awareness of seasonal influenza vaccination.
+
+[Page 5]
+    5.  Encouraging early medical consultation for high-risk individuals.
+
+    6.  Sharing verified public-health information.
+
+Community health workers can help educate residents about influenza symptoms, prevention and
+warning signs.
+
+11. Key Takeaways
+
+    •   Influenza is a contagious respiratory illness caused by influenza viruses.
+
+    •    It spreads mainly through respiratory particles.
+
+    •   Fever, cough, sore throat, headache and body pain are common symptoms.
+
+    •  Some people may develop serious complications, including pneumonia.
+
+    •   Vaccination and respiratory hygiene help reduce the risk of infection and severe illness.
+
+    •   People experiencing serious warning signs should seek urgent medical attention.

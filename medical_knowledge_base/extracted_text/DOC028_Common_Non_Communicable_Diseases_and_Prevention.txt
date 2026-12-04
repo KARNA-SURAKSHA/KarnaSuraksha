@@ -1,0 +1,344 @@
+DOCUMENT ID  : DOC028
+TITLE        : Common Non-Communicable Diseases and Prevention
+FILENAME     : Common_Non_Communicable_Diseases_and_Prevention.pdf
+FILE PATH    : original_documents/general_health/Common_Non_Communicable_Diseases_and_Prevention.pdf
+TOTAL PAGES  : 6
+PAGES OK     : 6
+CHAR COUNT   : 8564
+METHOD       : PyMuPDF
+STATUS       : SUCCESS
+
+================================================================================
+
+[Page 1]
+Common Non-Communicable Diseases and Prevention
+
+1. Introduction
+
+Non-communicable diseases (NCDs) are health conditions that are generally not transmitted from
+one person to another. They often develop over a long period and may require continuous
+monitoring and medical care.
+
+Common non-communicable diseases include:
+
+    •   Diabetes
+
+    •   High blood pressure (hypertension)
+
+    •   Heart and cardiovascular diseases
+
+    •   Chronic respiratory diseases
+
+    •   Cancer
+
+    •   Obesity
+
+Many NCDs can be prevented or managed through healthy lifestyle choices, regular health check-
+ups, early detection and appropriate medical care.
+
+2. Diabetes
+
+Diabetes is a condition in which blood glucose levels remain higher than normal because the body
+does not produce enough insulin or cannot use insulin effectively.
+
+Common signs and symptoms
+
+    •   Increased thirst
+
+    •   Frequent urination
+
+    •   Unusual tiredness
+
+    •   Increased hunger
+
+    •   Blurred vision
+
+    •   Slow healing of wounds
+
+    •   Unexplained weight changes
+
+Some people may have diabetes without noticeable symptoms.
+
+Prevention and health awareness
+
+    •   Maintain a balanced diet.
+
+    •   Engage in regular physical activity.
+
+    •   Maintain a healthy body weight.
+
+    •   Avoid tobacco use.
+
+    •   Limit foods and drinks with excessive added sugar.
+
+[Page 2]
+    •   Get blood glucose levels checked as advised by a healthcare professional.
+
+3. High Blood Pressure (Hypertension)
+
+Hypertension occurs when the force of blood against artery walls remains consistently higher than
+normal.
+
+It is often called a silent condition because many people do not experience noticeable symptoms.
+
+Possible warning signs
+
+Most people with hypertension have no symptoms. Very high blood pressure may sometimes be
+associated with severe headache, chest pain, breathlessness or vision changes. These symptoms
+require prompt medical assessment.
+
+Prevention and management awareness
+
+    •  Reduce excessive salt consumption.
+
+    •   Eat a balanced diet with fruits and vegetables.
+
+    •   Exercise regularly.
+
+    •   Avoid tobacco.
+
+    •   Limit alcohol consumption.
+
+    •   Monitor blood pressure periodically.
+
+    •   Follow prescribed treatment and medical advice.
+
+4. Heart and Cardiovascular Diseases
+
+Cardiovascular diseases affect the heart and blood vessels. They include conditions such as heart
+attacks and strokes.
+
+Warning signs of a possible heart attack
+
+    •   Chest pain, pressure or discomfort
+
+    •   Pain spreading to the arm, shoulder, back, neck or jaw
+
+    •   Breathlessness
+
+    •   Cold sweating
+
+    •  Nausea or dizziness
+
+Warning signs of a possible stroke
+
+    •  Sudden weakness or numbness of the face, arm or leg, especially on one side
+
+    •  Sudden difficulty speaking or understanding speech
+
+    •  Sudden loss of vision
+
+    •  Sudden difficulty walking or maintaining balance
+
+    •  Sudden severe headache without an obvious cause
+
+[Page 3]
+A suspected heart attack or stroke is a medical emergency. Seek emergency medical assistance
+immediately. Do not delay care while waiting for symptoms to disappear.
+
+5. Chronic Respiratory Diseases
+
+Chronic respiratory diseases affect the lungs and airways. Common examples include asthma and
+chronic obstructive pulmonary disease (COPD).
+
+Common symptoms
+
+    •   Persistent cough
+
+    •  Wheezing
+
+    •   Breathlessness
+
+    •   Chest tightness
+
+    •   Repeated respiratory infections
+
+Prevention and management awareness
+
+    •   Avoid smoking and second-hand smoke.
+
+    •  Reduce exposure to dust, smoke and indoor air pollution.
+
+    •   Improve ventilation in living spaces.
+
+    •  Use protective measures when exposed to occupational dust.
+
+    •   Follow medical advice and prescribed treatment.
+
+    •   Seek medical attention if breathing difficulties worsen.
+
+6. Cancer Awareness
+
+Cancer is a group of diseases in which abnormal cells grow uncontrollably and may spread to other
+parts of the body.
+
+Different cancers have different symptoms. Some possible warning signs include:
+
+    •  An unusual lump or swelling
+
+    •   Unexplained weight loss
+
+    •   Persistent changes in bowel or bladder habits
+
+    •  A wound that does not heal
+
+    •   Unusual bleeding
+
+    •   Persistent cough or voice changes
+
+    •  Changes in the appearance of a mole or skin lesion
+
+These signs do not necessarily mean a person has cancer. However, persistent or unusual changes
+should be evaluated by a qualified healthcare professional.
+
+Prevention and early detection
+
+[Page 4]
+    •   Avoid tobacco in all forms.
+
+    •   Maintain a healthy lifestyle.
+
+    •   Limit exposure to known cancer-causing substances.
+
+    •   Follow recommended screening programmes.
+
+    •   Seek medical advice about appropriate cancer screening.
+
+    •   Discuss eligible cancer-preventing vaccinations with a healthcare professional.
+
+7. Obesity and Healthy Body Weight
+
+Obesity is a condition involving excessive body fat that may affect overall health. It can increase the
+risk of diabetes, hypertension, heart disease and other health problems.
+
+Healthy habits
+
+    •   Eat balanced meals.
+
+    •   Include fruits, vegetables and fibre-rich foods.
+
+    •  Reduce frequent consumption of highly processed foods.
+
+    •   Stay physically active.
+
+    •   Maintain regular sleep habits.
+
+    •   Seek professional guidance for healthy weight management.
+
+8. Common Risk Factors for Non-Communicable Diseases
+
+Several risk factors contribute to the development of NCDs.
+
+Modifiable risk factors
+
+    •   Tobacco use
+
+    •   Excessive alcohol consumption
+
+    •   Unhealthy diet
+
+    •   Physical inactivity
+
+    •   Excessive salt and added sugar intake
+
+    •   Overweight and obesity
+
+    •   Air pollution
+
+Other contributing factors
+
+    •   Increasing age
+
+    •   Family history
+
+    •   Genetic factors
+
+    •   Existing health conditions
+
+[Page 5]
+Some risk factors cannot be changed, but healthy lifestyle choices and regular medical check-ups can
+help reduce overall risk.
+
+9. Importance of Regular Health Check-ups
+
+Regular health assessments can help identify health problems early, even when symptoms are
+absent.
+
+Depending on age, health history and individual risk, healthcare professionals may recommend:
+
+    •   Blood pressure measurement
+
+    •   Blood glucose testing
+
+    •   Cholesterol testing
+
+    •   Weight and body mass assessment
+
+    •   Appropriate cancer screening
+
+    •   Other tests based on individual health needs
+
+People should follow screening recommendations provided by qualified healthcare professionals.
+
+10. Role of Community Health Awareness
+
+Community-level awareness can help prevent and manage non-communicable diseases.
+
+Important community activities include:
+
+    •   Organising health awareness programmes.
+
+    •   Encouraging regular health check-ups.
+
+    •   Promoting physical activity and healthy eating.
+
+    •   Educating people about tobacco-related health risks.
+
+    •   Supporting access to primary healthcare facilities.
+
+    •   Encouraging people to seek medical advice early.
+
+Community health workers can help share awareness messages and guide people towards
+appropriate healthcare services.
+
+11. When to Seek Medical Assistance
+
+Seek medical attention when experiencing persistent or unusual symptoms.
+
+Seek emergency assistance immediately for:
+
+    •   Chest pain or suspected heart attack
+
+    •  Sudden weakness or difficulty speaking
+
+    •   Severe breathing difficulty
+
+    •  Sudden loss of consciousness
+
+    •   Other severe or rapidly worsening symptoms
+
+[Page 6]
+In India, call 112 for emergency assistance when required.
+
+12. Key Health Messages
+
+    •  Many non-communicable diseases can be prevented or their risks reduced.
+
+    •   Healthy food choices and regular physical activity support long-term health.
+
+    •   High blood pressure and diabetes may exist without noticeable symptoms.
+
+    •   Regular health check-ups support early detection.
+
+    •   Tobacco avoidance is important for preventing several NCDs.
+
+    •   Early medical attention can help prevent complications.
+
+    •   Follow qualified healthcare professionals' advice for testing and treatment.
+
+13. Disclaimer
+
+This document provides general health education and awareness information. It is not intended to
+diagnose, treat or replace professional medical advice. Symptoms and health risks vary between
+individuals. Consult a qualified healthcare professional for medical evaluation, screening
+recommendations and treatment decisions.

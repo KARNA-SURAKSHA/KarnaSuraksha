@@ -1,0 +1,427 @@
+DOCUMENT ID  : DOC024
+TITLE        : Common Health Screening and Preventive Checkups
+FILENAME     : Common_Health_Screening_and_Preventive_Checkups.pdf
+FILE PATH    : original_documents/general_health/Common_Health_Screening_and_Preventive_Checkups.pdf
+TOTAL PAGES  : 7
+PAGES OK     : 7
+CHAR COUNT   : 10465
+METHOD       : PyMuPDF
+STATUS       : SUCCESS
+
+================================================================================
+
+[Page 1]
+Common Health Screening and Preventive Check-ups
+
+1. Introduction
+
+Preventive healthcare focuses on identifying potential health problems early and reducing the risk of
+future diseases.
+
+Health screening involves checking individuals for certain health conditions before noticeable
+symptoms appear. Regular preventive check-ups can help identify risk factors and support timely
+medical care.
+
+Screening requirements vary according to age, sex, family history, lifestyle and existing health
+conditions.
+
+2. Importance of Preventive Health Check-ups
+
+Regular health check-ups can help:
+
+    •   Identify health problems at an early stage.
+
+    •   Monitor existing medical conditions.
+
+    •   Detect certain diseases before symptoms develop.
+
+    •   Assess individual health risks.
+
+    •   Encourage healthier lifestyle choices.
+
+    •  Reduce the possibility of complications through timely care.
+
+A healthcare professional can recommend suitable screening based on an individual's health profile.
+
+3. Blood Pressure Screening
+
+Blood pressure measurement helps identify hypertension.
+
+High blood pressure often develops without noticeable symptoms.
+
+Importance
+
+    •   Helps identify hypertension.
+
+    •   Supports monitoring of cardiovascular health.
+
+    •   Helps assess the risk of heart disease and stroke.
+
+General recommendations
+
+    •  Have blood pressure checked periodically.
+
+    •   Follow healthcare professionals' screening advice.
+
+    •   Maintain a healthy diet.
+
+    •  Reduce excessive salt consumption.
+
+    •  Remain physically active.
+
+    •   Follow prescribed treatment if diagnosed with hypertension.
+
+[Page 2]
+4. Blood Glucose Screening
+
+Blood glucose testing helps identify abnormal blood sugar levels and may help detect diabetes or
+prediabetes.
+
+Common tests
+
+    •   Fasting blood glucose.
+
+    •   Post-meal blood glucose.
+
+    •  HbA1c test.
+
+The choice of test depends on clinical circumstances.
+
+People who may need screening
+
+Screening may be recommended for people with:
+
+    •   Overweight or obesity.
+
+    •   Family history of diabetes.
+
+    •   Physical inactivity.
+
+    •   Previous elevated blood glucose.
+
+    •   Other recognised risk factors.
+
+Consult a healthcare professional about appropriate screening intervals.
+
+5. Cholesterol Screening
+
+Cholesterol testing helps assess levels of fats in the blood.
+
+A lipid profile may measure:
+
+    •   Total cholesterol.
+
+    •   LDL cholesterol.
+
+    •  HDL cholesterol.
+
+    •   Triglycerides.
+
+Abnormal lipid levels may increase the risk of cardiovascular diseases.
+
+Healthcare professionals determine the need and frequency of testing based on age, family history
+and other risk factors.
+
+6. Cancer Screening Awareness
+
+Cancer screening aims to identify certain cancers or precancerous changes before serious symptoms
+develop.
+
+Common screening programmes may include:
+
+Breast Cancer Screening
+
+[Page 3]
+Women should discuss appropriate breast cancer screening with healthcare professionals based on
+age and individual risk.
+
+Unusual lumps, nipple discharge or changes in breast appearance should be medically evaluated.
+
+Cervical Cancer Screening
+
+Cervical cancer screening may involve:
+
+    •  HPV testing.
+
+    •  Pap smear testing.
+
+The appropriate method and screening interval depend on age, previous results and applicable
+healthcare recommendations.
+
+Oral Cancer Awareness
+
+People with persistent mouth ulcers, unusual red or white patches, lumps or other changes in the
+mouth should seek professional examination.
+
+Tobacco users should be particularly aware of oral health risks.
+
+Colorectal Cancer Screening
+
+Screening may be recommended for certain age groups or individuals with increased risk.
+
+Healthcare professionals can advise on appropriate testing methods and timing.
+
+7. Kidney Health Screening
+
+Kidney function testing may be recommended for people with diabetes, hypertension or other risk
+factors for kidney disease.
+
+Common tests include:
+
+    •  Serum creatinine.
+
+    •   Estimated glomerular filtration rate (eGFR).
+
+    •   Urine albumin testing.
+
+Early identification of kidney problems can help support appropriate medical management.
+
+8. Eye Health Screening
+
+Regular eye examinations can help identify vision problems and certain eye diseases.
+
+Eye assessments may include:
+
+    •   Visual acuity testing.
+
+    •   Eye pressure measurement when indicated.
+
+    •   Examination of the retina.
+
+    •   Assessment for other eye conditions.
+
+People with diabetes may require regular eye examinations because diabetes can affect vision.
+
+[Page 4]
+Sudden vision loss or severe eye pain requires urgent medical attention.
+
+9. Dental Health Check-ups
+
+Dental examinations help identify problems affecting teeth and gums.
+
+A dental professional may assess:
+
+    •   Tooth decay.
+
+    •  Gum disease.
+
+    •   Oral infections.
+
+    •   Tooth alignment.
+
+    •   Unusual changes in the mouth.
+
+Maintain regular dental hygiene and attend check-ups as recommended.
+
+10. Maternal Health Check-ups
+
+Preventive care during pregnancy supports the health of the mother and developing baby.
+
+Antenatal care may include:
+
+    •   Blood pressure monitoring.
+
+    •   Blood and urine investigations.
+
+    •   Assessment of maternal nutrition.
+
+    •   Monitoring fetal growth.
+
+    •  Recommended screening tests.
+
+    •   Appropriate vaccination advice.
+
+Pregnant women should follow the antenatal care schedule recommended by their healthcare
+providers.
+
+11. Child Health and Growth Monitoring
+
+Regular health assessments support children's growth and development.
+
+Important activities include:
+
+    •   Weight measurement.
+
+    •   Height or length measurement.
+
+    •  Growth chart monitoring.
+
+    •   Developmental assessment.
+
+    •   Immunisation.
+
+    •   Nutrition assessment.
+
+    •   Vision and hearing evaluation when appropriate.
+
+[Page 5]
+Parents and caregivers should attend scheduled child health visits and discuss developmental
+concerns with healthcare professionals.
+
+12. Immunisation and Preventive Vaccination
+
+Vaccination is an important preventive healthcare measure.
+
+Vaccines help protect individuals and communities against several infectious diseases.
+
+Important practices include:
+
+    •   Follow the applicable national immunisation schedule.
+
+    •   Maintain vaccination records.
+
+    •   Attend scheduled vaccination appointments.
+
+    •   Discuss missed or delayed vaccinations with healthcare workers.
+
+    •   Seek professional advice about additional vaccines based on age and health conditions.
+
+13. Health Screening for Older Adults
+
+Older adults may require periodic health assessments based on individual risk and medical history.
+
+Healthcare professionals may recommend:
+
+    •   Blood pressure monitoring.
+
+    •   Diabetes screening.
+
+    •   Cholesterol testing.
+
+    •   Vision and hearing assessments.
+
+    •  Bone health assessment.
+
+    •   Cancer screening where appropriate.
+
+    •   Assessment of mobility and fall risk.
+
+    •   Medication review.
+
+Screening should be individualised rather than applying the same tests to everyone.
+
+14. Common Preventive Health Practices
+
+Apart from medical screening, everyday habits are important for disease prevention.
+
+    •   Eat balanced and nutritious meals.
+
+    •   Exercise regularly.
+
+    •   Maintain a healthy body weight.
+
+    •   Avoid tobacco.
+
+    •   Limit alcohol consumption.
+
+    •   Get adequate sleep.
+
+[Page 6]
+    •   Maintain personal hygiene.
+
+    •   Drink safe water.
+
+    •   Follow recommended vaccinations.
+
+    •   Seek medical attention for persistent symptoms.
+
+15. Keeping Health Records
+
+Maintaining personal health records helps individuals and healthcare professionals monitor health
+over time.
+
+Useful records include:
+
+    •   Previous medical reports.
+
+    •   Blood pressure readings.
+
+    •   Blood glucose results.
+
+    •   Vaccination records.
+
+    •   Medication information.
+
+    •   Allergy information.
+
+    •   Previous screening results.
+
+    •   Relevant family medical history.
+
+Keep medical records secure and share them only with appropriate healthcare professionals or
+authorised services.
+
+16. Role of Community Health Workers
+
+Community health workers can support preventive healthcare through awareness and referral
+activities.
+
+Important activities include:
+
+    •   Encouraging regular health check-ups.
+
+    •   Sharing information about screening programmes.
+
+    •   Promoting vaccination awareness.
+
+    •   Supporting maternal and child health services.
+
+    •   Educating communities about diabetes and hypertension.
+
+    •   Identifying people who may benefit from healthcare evaluation.
+
+    •   Guiding individuals towards nearby primary healthcare facilities.
+
+Community health workers should not independently diagnose medical conditions or interpret
+complex test results.
+
+17. When to Seek Medical Assistance
+
+[Page 7]
+Do not wait for a scheduled health check-up when experiencing serious symptoms.
+
+Seek prompt medical evaluation for:
+
+    •   Persistent unexplained weight loss.
+
+    •   Unusual lumps or swelling.
+
+    •   Persistent bleeding.
+
+    •  Changes in vision.
+
+    •   Persistent cough.
+
+    •   Unusual fatigue.
+
+    •   Non-healing wounds.
+
+    •   Other unexplained or worsening symptoms.
+
+Seek emergency assistance for chest pain, severe breathing difficulty, sudden weakness, loss of
+consciousness or other life-threatening symptoms.
+
+18. Key Health Messages
+
+    •   Preventive healthcare supports early identification of health problems.
+
+    •   Blood pressure and blood glucose screening can help identify important health risks.
+
+    •   Cancer screening should follow age-appropriate and risk-based recommendations.
+
+    •   Maternal and child health check-ups are important throughout pregnancy and childhood.
+
+    •   Vaccination protects individuals and communities.
+
+    •   Screening needs differ between individuals.
+
+    •   Maintain health records and attend recommended check-ups.
+
+    •   Consult qualified healthcare professionals for screening decisions.
+
+19. Disclaimer
+
+This document provides general preventive healthcare and screening awareness information. It does
+not replace medical evaluation or individual screening recommendations. The need, method and
+frequency of screening vary according to age, sex, medical history, family history and other risk
+factors. Consult a qualified healthcare professional for personalised preventive care.

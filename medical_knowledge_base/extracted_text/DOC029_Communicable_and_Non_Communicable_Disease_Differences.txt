@@ -1,0 +1,312 @@
+DOCUMENT ID  : DOC029
+TITLE        : Communicable and Non-Communicable Disease Differences
+FILENAME     : Communicable_and_Non_Communicable_Disease_Differences.pdf
+FILE PATH    : original_documents/general_health/Communicable_and_Non_Communicable_Disease_Differences.pdf
+TOTAL PAGES  : 5
+PAGES OK     : 5
+CHAR COUNT   : 8430
+METHOD       : PyMuPDF
+STATUS       : SUCCESS
+
+================================================================================
+
+[Page 1]
+Communicable and Non-Communicable Disease Differences
+
+1. Introduction
+
+Diseases are health conditions that affect the normal functioning of the body. They can be broadly
+classified into two categories: communicable diseases and non-communicable diseases.
+
+Understanding the difference between these categories helps individuals and communities adopt
+suitable prevention practices, recognise health risks and seek appropriate medical care.
+
+2. Communicable Diseases
+
+Communicable diseases are illnesses caused by infectious agents that can spread from one person to
+another, from animals to humans, or through contaminated food, water or the environment.
+
+These diseases may be caused by:
+
+    •   Viruses.
+
+    •   Bacteria.
+
+    •   Parasites.
+
+    •   Fungi.
+
+Examples
+
+    •   Dengue.
+
+    •   Malaria.
+
+    •   Typhoid.
+
+    •   Influenza.
+
+    •   Tuberculosis.
+
+    •   COVID-19.
+
+    •   Chikungunya.
+
+Common modes of transmission
+
+Direct contact: Some infections spread through direct physical contact with an infected person.
+
+Respiratory transmission: Some infections spread through respiratory particles released when an
+infected person breathes, coughs, sneezes or talks.
+
+Contaminated food and water: Some infections spread when people consume food or water
+contaminated with infectious organisms.
+
+Vector-borne transmission: Some diseases spread through infected mosquitoes or other vectors.
+
+Animal-to-human transmission: Certain infections can spread through contact with infected animals
+or animal products.
+
+Blood and body fluids: Some infections spread through exposure to infected blood or specific body
+fluids.
+
+[Page 2]
+Prevention
+
+    •   Maintain personal hygiene.
+
+    •  Wash hands regularly.
+
+    •   Drink safe water.
+
+    •  Consume properly prepared food.
+
+    •   Follow recommended vaccination schedules.
+
+    •   Prevent mosquito breeding.
+
+    •   Avoid close contact when experiencing symptoms of contagious respiratory infections.
+
+    •   Seek medical advice when symptoms occur.
+
+    •   Follow infection prevention instructions provided by healthcare professionals.
+
+3. Non-Communicable Diseases
+
+Non-communicable diseases are generally long-term health conditions that do not spread directly
+from one person to another.
+
+They may develop due to a combination of genetic, physiological, environmental and lifestyle-related
+factors.
+
+Examples
+
+    •   Diabetes.
+
+    •   Hypertension.
+
+    •   Heart diseases.
+
+    •   Stroke.
+
+    •   Chronic respiratory diseases.
+
+    •   Cancer.
+
+    •   Obesity.
+
+Common risk factors
+
+    •   Tobacco use.
+
+    •   Unhealthy diet.
+
+    •   Physical inactivity.
+
+    •   Excessive alcohol consumption.
+
+    •   Air pollution.
+
+    •   Family history.
+
+    •   Increasing age.
+
+Prevention and management awareness
+
+[Page 3]
+    •   Follow a balanced diet.
+
+    •  Remain physically active.
+
+    •   Avoid tobacco.
+
+    •   Limit alcohol consumption.
+
+    •   Maintain a healthy body weight.
+
+    •   Attend regular health check-ups.
+
+    •   Monitor blood pressure and blood glucose when recommended.
+
+    •   Follow prescribed medical treatment.
+
+4. Key Differences Between Communicable and Non-Communicable Diseases
+
+Feature     Communicable Diseases                  Non-Communicable Diseases
+
+Basic nature Infectious conditions                         Generally non-infectious conditions
+
+                                                           Genetic, lifestyle, physiological and
+Cause        Viruses, bacteria, parasites or fungi
+                                                       environmental factors
+
+          May spread between people, animals or       Generally do not spread directly
+Transmission
+            through environmental sources             between people
+
+Duration   May be short-term or long-term              Often long-term
+
+             Hygiene, vaccination, sanitation and infection  Healthy lifestyle, risk reduction and
+Prevention
+              control                                        regular screening
+
+                                                           Diabetes, hypertension and heart
+Examples   Dengue, malaria, typhoid and influenza
+                                                          disease
+
+5. Can Communicable Diseases Become Non-Communicable Diseases?
+
+Communicable and non-communicable diseases are different categories, but some infections can
+contribute to the development of long-term health conditions.
+
+For example:
+
+    •   Certain viral infections can increase the risk of specific cancers.
+
+    •  Some infections can cause long-term organ damage.
+
+    •   Certain infectious diseases can result in chronic health complications.
+
+This shows why preventing infections and seeking appropriate medical care are important.
+
+6. Importance of Early Detection
+
+Early identification of health problems can help reduce complications.
+
+For communicable diseases, early recognition can help:
+
+    •   Identify possible infections.
+
+[Page 4]
+    •   Support timely medical evaluation.
+
+    •  Reduce further transmission.
+
+    •   Enable appropriate public health measures.
+
+For non-communicable diseases, early detection can help:
+
+    •   Identify health risks before severe complications develop.
+
+    •   Support timely lifestyle changes.
+
+    •   Enable appropriate medical management.
+
+    •   Improve long-term health outcomes.
+
+7. Role of Community Health Awareness
+
+Community awareness helps people understand how different diseases develop and how they can be
+prevented.
+
+Important community activities include:
+
+    •   Conducting health education programmes.
+
+    •   Promoting vaccination awareness.
+
+    •   Encouraging proper sanitation.
+
+    •   Sharing information about disease transmission.
+
+    •   Supporting mosquito control activities.
+
+    •   Encouraging healthy eating and physical activity.
+
+    •   Promoting regular health check-ups.
+
+    •   Guiding people towards appropriate healthcare facilities.
+
+Community health workers can support awareness and reporting activities while ensuring that
+individual medical concerns are referred to qualified healthcare professionals.
+
+8. Importance of Disease Surveillance
+
+Disease surveillance involves the systematic collection, analysis and interpretation of health
+information to identify disease patterns and support public health action.
+
+For communicable diseases, surveillance can help public health authorities:
+
+    •   Identify increases in reported cases.
+
+    •   Monitor disease trends.
+
+    •   Recognise possible outbreaks.
+
+    •   Coordinate prevention and response activities.
+
+    •  Communicate public health information.
+
+[Page 5]
+For non-communicable diseases, health information can help authorities understand the burden of
+chronic conditions and plan prevention programmes.
+
+Aggregated community-level information can support public health awareness while protecting
+individual privacy.
+
+9. When to Seek Medical Assistance
+
+Consult a qualified healthcare professional when experiencing persistent, unusual or worsening
+symptoms.
+
+Seek emergency assistance for:
+
+    •   Severe breathing difficulty.
+
+    •   Chest pain.
+
+    •  Sudden weakness or difficulty speaking.
+
+    •   Loss of consciousness.
+
+    •   Seizures.
+
+    •   Severe dehydration.
+
+    •   Other serious or rapidly worsening symptoms.
+
+Do not rely on online information or self-assessment to diagnose a disease.
+
+10. Key Health Messages
+
+    •  Communicable diseases are caused by infectious agents and may spread through different
+        transmission routes.
+
+    •  Non-communicable diseases generally do not spread directly from person to person.
+
+    •   Hygiene, sanitation and vaccination help prevent many communicable diseases.
+
+    •   Healthy lifestyle habits can reduce the risk of many non-communicable diseases.
+
+    •   Early detection supports better health management.
+
+    •  Community awareness and disease surveillance support public health protection.
+
+    •   Seek professional medical advice for health concerns.
+
+11. Disclaimer
+
+This document provides general health education and public health awareness information. It is not
+intended to diagnose, treat or replace professional medical advice. Disease transmission, risk factors
+and prevention measures vary by condition. Consult qualified healthcare professionals and follow
+relevant public health guidance for individual medical concerns.

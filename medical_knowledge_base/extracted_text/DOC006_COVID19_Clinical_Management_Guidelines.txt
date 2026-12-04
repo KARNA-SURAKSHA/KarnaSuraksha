@@ -1,0 +1,270 @@
+DOCUMENT ID  : DOC006
+TITLE        : COVID-19 Clinical Management Guidelines
+FILENAME     : COVID19_Clinical_Management_Guidelines.pdf
+FILE PATH    : original_documents/infectious_diseases/COVID19_Clinical_Management_Guidelines.pdf
+TOTAL PAGES  : 5
+PAGES OK     : 5
+CHAR COUNT   : 6934
+METHOD       : PyMuPDF
+STATUS       : SUCCESS
+
+================================================================================
+
+[Page 1]
+COVID-19
+
+Clinical Overview, Symptoms, Prevention and Health Awareness
+
+Project: KarnaSuraksha – Community Health Surveillance System
+Category: Infectious Diseases
+Disease: COVID-19
+Document Type: General Health Awareness and Educational Reference
+Version: 1.0
+
+1. Introduction
+
+Coronavirus Disease 2019 (COVID-19) is an infectious respiratory illness caused by the Severe Acute
+Respiratory Syndrome Coronavirus 2 (SARS-CoV-2).
+
+The disease was first identified in 2019 and subsequently spread across the world.
+
+COVID-19 can cause illness ranging from mild respiratory symptoms to severe disease requiring
+hospitalization.
+
+Older adults, immunocompromised individuals and people with certain underlying medical
+conditions may be at increased risk of severe illness.
+
+2. Causes and Transmission
+
+COVID-19 is caused by the SARS-CoV-2 virus.
+
+The virus spreads mainly through respiratory particles released by an infected person.
+
+Common transmission pathways include:
+
+    •   Inhaling respiratory particles from an infected person.
+
+    •   Close contact with an infected individual.
+
+    •   Exposure to respiratory particles in poorly ventilated indoor environments.
+
+Transmission risk can increase in crowded and poorly ventilated spaces.
+
+An infected person may transmit the virus even before developing noticeable symptoms.
+
+3. Common Symptoms
+
+COVID-19 symptoms can vary from person to person.
+
+Common symptoms include:
+
+    •   Fever or chills.
+
+    •   Cough.
+
+    •   Sore throat.
+
+    •  Runny or blocked nose.
+
+    •   Headache.
+
+[Page 2]
+    •   Fatigue.
+
+    •  Muscle and body pain.
+
+    •   Loss or change of taste or smell.
+
+    •   Shortness of breath.
+
+    •  Nausea or diarrhoea.
+
+Some infected individuals may have no noticeable symptoms.
+
+4. Warning Signs and Complications
+
+COVID-19 can sometimes cause severe respiratory illness and other complications.
+
+Warning signs requiring urgent medical attention include:
+
+    •   Difficulty breathing.
+
+    •   Persistent chest pain or pressure.
+
+    •  New confusion.
+
+    •   Inability to stay awake or difficulty waking.
+
+    •   Bluish or pale discoloration of lips or skin.
+
+    •   Severe weakness or deterioration in general condition.
+
+Possible complications include:
+
+    •  Pneumonia.
+
+    •   Acute respiratory distress.
+
+    •   Worsening of existing medical conditions.
+
+    •   Persistent symptoms after the initial infection.
+
+Seek urgent medical attention if serious warning signs occur.
+
+5. Diagnosis
+
+COVID-19 diagnosis is based on clinical assessment and appropriate testing.
+
+Healthcare professionals may recommend:
+
+    •   RT-PCR testing.
+
+    •   Rapid antigen testing.
+
+The need for testing depends on symptoms, exposure history, local testing recommendations and
+clinical circumstances.
+
+A negative result does not always rule out infection, particularly if testing occurs too early.
+
+Consult a healthcare professional if symptoms persist or worsen.
+
+6. Clinical Management
+
+[Page 3]
+Management depends on the severity of illness and the individual's risk factors.
+
+People with mild illness may be advised to:
+
+    •   Rest adequately.
+
+    •   Maintain sufficient fluid intake.
+
+    •   Monitor symptoms.
+
+    •   Follow healthcare professional recommendations.
+
+    •  Reduce contact with others while infectious.
+
+People at increased risk of severe disease may require early medical evaluation and specific
+treatment.
+
+Severe cases may require hospital-based care and respiratory support.
+
+Important medication safety precautions:
+
+    •  Do not self-prescribe antiviral medicines.
+
+    •  Do not take antibiotics unless prescribed for a suspected or confirmed bacterial infection.
+
+    •  Do not use steroids without medical supervision.
+
+    •   Seek medical assessment if breathing difficulties or other warning signs develop.
+
+7. Prevention and Precautions
+
+Respiratory Hygiene
+
+    •   Cover the mouth and nose when coughing or sneezing.
+
+    •   Dispose of tissues safely.
+
+    •  Wash hands regularly.
+
+Personal Protection
+
+    •  Wear a well-fitting mask when appropriate, especially in crowded or poorly ventilated
+         settings.
+
+    •   Avoid close contact with people experiencing respiratory symptoms.
+
+    •   Avoid touching the eyes, nose and mouth with unwashed hands.
+
+Indoor Environment
+
+    •   Improve ventilation by opening windows and doors where possible.
+
+    •   Avoid overcrowded indoor spaces when respiratory infections are circulating.
+
+    •   Maintain clean frequently touched surfaces.
+
+Community Prevention
+
+    •  Promote awareness of respiratory infection symptoms.
+
+    •   Encourage people who are ill to reduce contact with others.
+
+[Page 4]
+    •   Support access to appropriate healthcare services.
+
+    •   Follow current public-health recommendations.
+
+8. Vaccination
+
+COVID-19 vaccines help reduce the risk of severe illness, hospitalization and death.
+
+Vaccine recommendations, available products and booster schedules may change over time.
+
+Eligibility and vaccination recommendations depend on factors such as age, health conditions and
+current national guidance.
+
+Consult a qualified healthcare professional or local health authority for current vaccination
+recommendations.
+
+Vaccination does not eliminate all risk of infection, so other preventive practices remain important.
+
+9. When Should You Visit a Healthcare Facility?
+
+Seek medical assessment when experiencing:
+
+    •   Persistent or worsening fever.
+
+    •  Cough with breathing difficulties.
+
+    •  Symptoms that continue or worsen.
+
+    •  COVID-19 symptoms in individuals at increased risk of severe disease.
+
+Seek urgent medical care for severe breathing difficulties, chest pain, confusion or inability to stay
+awake.
+
+Do not delay emergency care while waiting for a test result.
+
+10. Community Health Awareness
+
+Community participation is important in reducing the spread of COVID-19.
+
+Recommended community-level measures include:
+
+    1.  Promoting respiratory hygiene.
+
+    2.  Encouraging appropriate vaccination.
+
+    3.  Improving ventilation in public buildings.
+
+    4.  Sharing accurate health information.
+
+    5.  Encouraging early medical consultation for high-risk individuals.
+
+    6.  Supporting access to testing and healthcare services when indicated.
+
+    7.  Following public-health guidance during outbreaks.
+
+Community health workers can help residents understand symptoms, prevention and when to seek
+medical care.
+
+11. Key Takeaways
+
+[Page 5]
+•  COVID-19 is caused by the SARS-CoV-2 virus.
+
+•    It spreads mainly through respiratory particles.
+
+•   Fever, cough, sore throat and fatigue are common symptoms.
+
+•  Some individuals may develop severe respiratory complications.
+
+•   Vaccination helps reduce the risk of severe disease.
+
+•  Good ventilation, respiratory hygiene and appropriate precautions help reduce transmission.
+
+•   Serious warning signs require urgent medical attention.

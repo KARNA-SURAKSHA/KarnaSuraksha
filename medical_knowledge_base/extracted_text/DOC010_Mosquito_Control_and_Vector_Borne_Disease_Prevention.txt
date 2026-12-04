@@ -1,0 +1,238 @@
+DOCUMENT ID  : DOC010
+TITLE        : Mosquito Control and Vector Borne Disease Prevention
+FILENAME     : Mosquito_Control_and_Vector_Borne_Disease_Prevention.pdf
+FILE PATH    : original_documents/prevention_and_precautions/Mosquito_Control_and_Vector_Borne_Disease_Prevention.pdf
+TOTAL PAGES  : 4
+PAGES OK     : 4
+CHAR COUNT   : 6463
+METHOD       : PyMuPDF
+STATUS       : SUCCESS
+
+================================================================================
+
+[Page 1]
+Mosquito Control and Vector-Borne Disease Prevention
+
+1. Introduction
+
+Mosquito-borne diseases are infections transmitted to humans through the bites of infected
+mosquitoes. They are an important public health concern in India, particularly in tropical and
+monsoon-affected regions.
+
+Common mosquito-borne diseases include:
+
+    •  Dengue
+
+    •   Malaria
+
+    •   Chikungunya
+
+Preventing mosquito breeding and avoiding mosquito bites are important ways to reduce the spread
+of these diseases.
+
+2. How Mosquito-Borne Diseases Spread
+
+Different mosquito species transmit different diseases.
+
+    •  Dengue: Primarily transmitted by infected Aedes mosquitoes.
+
+    •   Chikungunya: Transmitted by infected Aedes mosquitoes.
+
+    •   Malaria: Transmitted by infected female Anopheles mosquitoes.
+
+Mosquitoes can breed in or around homes, especially where water collects and remains undisturbed.
+
+3. Common Mosquito Breeding Places
+
+Potential breeding sites include:
+
+    •  Open water containers and storage tanks.
+
+    •   Flower pots and plant trays.
+
+    •   Discarded tyres, coconut shells and plastic containers.
+
+    •  Uncovered water drums and buckets.
+
+    •   Blocked drains and gutters.
+
+    •   Construction sites where water accumulates.
+
+    •   Other containers that collect stagnant water.
+
+Even small collections of water can become breeding sites for certain mosquitoes.
+
+4. Preventing Mosquito Breeding
+
+Community members should:
+
+    1.  Empty and clean water containers regularly.
+
+    2.  Keep water storage tanks and containers tightly covered.
+
+    3.  Remove discarded items that collect rainwater.
+
+[Page 2]
+    4.  Clean flower-pot trays and other water-holding objects.
+
+    5.  Dispose of waste properly.
+
+    6.  Keep drains and surroundings clean and free from blockages.
+
+    7.  Check rooftops, gardens and outdoor areas after rainfall.
+
+    8.  Report mosquito breeding sites to the appropriate local authorities.
+
+Water containers should be cleaned regularly, including their inner surfaces, to remove mosquito
+eggs where applicable.
+
+5. Preventing Mosquito Bites
+
+The following precautions can reduce mosquito bites:
+
+    •  Use mosquito nets while sleeping.
+
+    •  Wear long-sleeved shirts and long trousers, especially during periods of mosquito activity.
+
+    •  Use mosquito repellents according to product instructions.
+
+    •    Install window and door screens where possible.
+
+    •  Use suitable mosquito-control measures recommended by local health authorities.
+
+    •   Give particular attention to protecting infants, children, older adults and people who are
+        unwell.
+
+6. Important Differences Between Mosquito-Borne Diseases
+
+Dengue
+
+    •   Transmitted mainly by infected Aedes mosquitoes.
+
+    •  Common symptoms include fever, headache, body pain, joint pain, nausea and rash.
+
+    •  Warning signs can include severe abdominal pain, persistent vomiting, bleeding and unusual
+       weakness.
+
+    •   Severe symptoms require urgent medical assessment.
+
+Chikungunya
+
+    •   Transmitted by infected Aedes mosquitoes.
+
+    •  Common symptoms include fever and significant joint pain.
+
+    •   Joint pain may continue after the fever improves.
+
+    •   Medical assessment is recommended when symptoms occur.
+
+Malaria
+
+    •   Transmitted by infected female Anopheles mosquitoes.
+
+    •  Symptoms may include fever, chills, sweating, headache, body aches and weakness.
+
+    •   Suspected malaria requires timely testing and medical evaluation.
+
+[Page 3]
+Symptoms alone cannot reliably distinguish these diseases. Medical testing may be necessary.
+
+7. Symptoms That Require Medical Attention
+
+Seek medical evaluation if a person develops:
+
+    •   Fever with chills or sweating.
+
+    •   Persistent or high fever.
+
+    •   Severe headache or body pain.
+
+    •   Significant joint pain.
+
+    •   Repeated vomiting.
+
+    •   Unusual weakness or worsening symptoms.
+
+Seek emergency medical care for severe abdominal pain, difficulty breathing, confusion, seizures,
+fainting, bleeding or other signs of serious illness.
+
+Do not delay medical care while attempting home remedies.
+
+8. Community-Level Prevention
+
+Mosquito control is more effective when households and communities work together.
+
+Community members can:
+
+    •   Organize regular cleaning activities.
+
+    •   Identify and remove mosquito breeding sites.
+
+    •   Share prevention information with neighbours.
+
+    •   Support local public health awareness campaigns.
+
+    •   Report unusual increases in fever cases to appropriate health workers.
+
+    •   Cooperate with mosquito-control activities conducted by health authorities.
+
+Schools, community groups, local bodies and healthcare workers can help spread awareness.
+
+9. Role of Health Workers and Local Authorities
+
+Health workers and local authorities may support prevention through:
+
+    •  Community awareness programmes.
+
+    •   Identification of mosquito breeding locations.
+
+    •   Surveillance and reporting of suspected cases.
+
+    •   Guidance on safe water storage and sanitation.
+
+    •   Appropriate vector-control activities.
+
+    •   Coordination with public health departments.
+
+Chemical control measures should be carried out only by trained or authorized personnel using
+approved methods.
+
+[Page 4]
+10. Common Prevention Mistakes
+
+Avoid the following:
+
+    •   Leaving water containers uncovered.
+
+    •   Ignoring stagnant water around homes.
+
+    •  Assuming that a clean-looking container cannot support mosquito breeding.
+
+    •  Depending only on mosquito sprays while ignoring breeding sites.
+
+    •   Ignoring fever or delaying medical assessment.
+
+    •   Taking medicines without appropriate medical advice.
+
+11. Key Public Health Messages
+
+    •   Prevent mosquito breeding by removing stagnant water.
+
+    •  Keep water storage containers covered.
+
+    •   Protect yourself from mosquito bites.
+
+    •   Maintain clean surroundings.
+
+    •   Seek medical advice when fever develops.
+
+    •   Report suspected disease clusters to appropriate health workers.
+
+    •  Community participation is essential for mosquito control.
+
+12. Important Disclaimer
+
+This document provides general health-awareness information about mosquito control and
+prevention of mosquito-borne diseases. It is not a substitute for professional medical advice,
+diagnosis or treatment. Follow guidance issued by qualified healthcare professionals and local public
+health authorities.
