@@ -97,8 +97,6 @@ def test_all_cases_trend():
     assert rows[("C", "Dengue")]["trend"] == "steady"
 
 
-<<<<<<< HEAD
-
 def test_taluk_without_coordinates_gets_approximate_point_in_its_district():
     from app.spread.geo import resolve_geo, DISTRICT_ANCHOR
     exact = resolve_geo("Madikeri", "Kodagu")
@@ -148,8 +146,7 @@ def test_forecast_dated_from_each_series_own_last_week():
     legacy = forecast(LOC[:1], series, 202638, 1, nb, ["Dengue"])
     assert legacy[0]["forecast_week_number"] == 202639
 
-=======
->>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_")]
     for t in tests:

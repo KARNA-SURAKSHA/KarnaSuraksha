@@ -6,25 +6,18 @@ to change the schema (zero breaking changes), so coordinates live here.
 Resolution order for a taluk name:
   1. TALUK_GEO (explicit, editable below)
   2. the 40-city table from your original locations.py (same name)
-<<<<<<< HEAD
   3. approximate point near the district anchor (DISTRICT_ANCHOR below),
      flagged `approximate` and listed in /spread/meta.approximate_taluks
   4. unmapped (district unknown too) -> skipped, listed in /spread/meta.unmapped_taluks
-=======
-  3. unmapped -> skipped on the map and listed in /spread/meta.unmapped_taluks
->>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
 
 Coordinates below are APPROXIMATE town-centre values (good enough for a
 50 km neighbour radius). Verify/replace them for anything you present.
 Format: name -> (lat, lon, connectivity_score 1-10, healthcare_index 1-10)
 """
 
-<<<<<<< HEAD
 import math
 import zlib
 
-=======
->>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
 TALUK_GEO = {
     # Kodagu
     "Madikeri":                (12.4244, 75.7382, 6, 7),
@@ -59,7 +52,6 @@ def _cities():
     return _CITY_CACHE
 
 
-<<<<<<< HEAD
 # District anchor points for taluks that have no exact coordinates yet.
 # Inland towns are used for coastal districts so offsets stay on land.
 # Format: district name (as in the districts table) -> (lat, lon)
@@ -144,22 +136,9 @@ def resolve_geo(taluk_name: str, district_name: str = None):
         lat, lon, conn, hc = TALUK_GEO[taluk_name]
         return {"latitude": lat, "longitude": lon,
                 "connectivity_score": conn, "healthcare_index": hc, "approximate": False}
-=======
-def resolve_geo(taluk_name: str):
-    """Return dict(latitude, longitude, connectivity_score, healthcare_index) or None."""
-    if taluk_name in TALUK_GEO:
-        lat, lon, conn, hc = TALUK_GEO[taluk_name]
-        return {"latitude": lat, "longitude": lon,
-                "connectivity_score": conn, "healthcare_index": hc}
->>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
     city = _cities().get(taluk_name.lower())
     if city:
         return {"latitude": city["latitude"], "longitude": city["longitude"],
                 "connectivity_score": city["connectivity_score"],
-<<<<<<< HEAD
                 "healthcare_index": city["healthcare_index"], "approximate": False}
     return _approximate(taluk_name, district_name)
-=======
-                "healthcare_index": city["healthcare_index"]}
-    return None
->>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5

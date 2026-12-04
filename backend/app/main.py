@@ -63,14 +63,6 @@ from .routers.medical_chat import (
 )
 
 
-<<<<<<< HEAD
-=======
-from .routers.medical import (
-    router as medical_router,
-)
-
-
->>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
 from .routers.medical_supervisor import (
     router as medical_supervisor_router,
 )
@@ -274,18 +266,6 @@ app.include_router(
 
 
 # ============================================================
-<<<<<<< HEAD
-=======
-# LEGACY MEDICAL ROUTES
-# ============================================================
-
-app.include_router(
-    medical_router
-)
-
-
-# ============================================================
->>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
 # AI MEDICAL CHATBOT
 # ============================================================
 
