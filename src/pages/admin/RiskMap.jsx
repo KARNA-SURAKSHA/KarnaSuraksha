@@ -15,6 +15,7 @@ import {
 
 import RiskBadge from "../../components/RiskBadge";
 import SpreadMapLazy from "../../components/spread/SpreadMapLazy";
+<<<<<<< HEAD
 import { REPORTABLE_DISEASES } from "../../components/spread/mapTheme";
 
 // Static list + anything reportable that it lacks (e.g. Tuberculosis, COVID-19)
@@ -25,6 +26,8 @@ const DISEASE_OPTIONS = [
 
 const lower = (v) => String(v || "").trim().toLowerCase();
 const talukKeyOf = (p) => p.taluk_id ?? `name:${lower(p.taluk_name)}`;
+=======
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
 
 export default function RiskMap({
   location,
@@ -50,10 +53,13 @@ export default function RiskMap({
   const [selectedId] =
     useState(location.taluk?.id || null);
 
+<<<<<<< HEAD
   // disease currently shown on the map (the map's own tab)
   const [mapDisease, setMapDisease] =
     useState("");
 
+=======
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
   // taluk picked on the real map (map -> Selected Area panel)
   const [mapPick, setMapPick] =
     useState(null);
@@ -106,6 +112,7 @@ export default function RiskMap({
 
     filtered.forEach((p) => {
 
+<<<<<<< HEAD
       // /admin/predictions sends taluk_name but no taluk_id: group by name then
       const key = talukKeyOf(p);
 
@@ -115,6 +122,14 @@ export default function RiskMap({
           key,
           {
             taluk_id: key,
+=======
+      if (!grouped.has(p.taluk_id)) {
+
+        grouped.set(
+          p.taluk_id,
+          {
+            taluk_id: p.taluk_id,
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
             taluk_name:
               p.taluk_name,
             current_cases: 0,
@@ -131,7 +146,11 @@ export default function RiskMap({
       }
 
       const item =
+<<<<<<< HEAD
         grouped.get(talukKeyOf(p));
+=======
+        grouped.get(p.taluk_id);
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
 
       item.current_cases +=
         p.current_cases;
@@ -224,7 +243,11 @@ export default function RiskMap({
               All Diseases
             </option>
 
+<<<<<<< HEAD
             {DISEASE_OPTIONS.map((d) => (
+=======
+            {DISEASES.map((d) => (
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
               <option
                 key={d}
                 value={d}
@@ -249,6 +272,7 @@ export default function RiskMap({
           district={location.district?.name || ""}
           highlightTaluk={location.taluk?.name || ""}
           disease={disease}
+<<<<<<< HEAD
           onDiseaseChange={(d) => {
             setDisease(d);
             setMapDisease(d);
@@ -344,13 +368,47 @@ function SelectedArea({ pick, predictions, disease, fallbackEntry }) {
         </h3>
       </div>
       {body}
+=======
+          onDiseaseChange={setDisease}
+          showAnalytics={false}
+          onTalukSelect={(name) => {
+            const hit = entries.find((e) => e.taluk_name === name);
+            if (hit) setMapPick(hit.taluk_id);
+          }}
+        />
+
+        <div className="bg-white rounded-2xl border border-[#E8E2D8] p-5">
+          <div className="flex items-center gap-2 mb-4">
+            <AlertCircle size={18} className="text-[#0B7A33]" />
+            <h3 className="font-semibold text-[15px] text-[#1F3144]">
+              Selected Area
+            </h3>
+          </div>
+          {(() => {
+            const pickedId = mapPick || effectiveSelectedId;
+            const picked = entries.find((e) => e.taluk_id === pickedId);
+            return picked ? (
+              <RiskDetails entry={picked} />
+            ) : (
+              <p className="text-[13px] leading-5 text-[#7A8598]">
+                Click a taluk on the map or in the list to inspect current and predicted cases.
+              </p>
+            );
+          })()}
+        </div>
+      </div>
+
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
     </div>
   );
 }
 
 function RiskDetails({
   entry,
+<<<<<<< HEAD
   note = "",
+=======
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
 }) {
   return (
     <div>
@@ -385,31 +443,48 @@ function RiskDetails({
 
         <Row
           label="Trend"
+<<<<<<< HEAD
           value={entry.trend || "—"}
+=======
+          value={entry.trend}
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
         />
 
         <Row
           label="Confidence"
+<<<<<<< HEAD
           value={
             Number.isFinite(Number(entry.confidence))
               ? `${Math.round(Number(entry.confidence) * 100)}%`
               : "—"
           }
+=======
+          value={`${Math.round(
+            entry.confidence * 100
+          )}%`}
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
         />
 
         {entry.top_disease && (
           <Row
+<<<<<<< HEAD
             label="Disease"
+=======
+            label="Leading Disease"
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
             value={entry.top_disease}
           />
         )}
 
       </div>
 
+<<<<<<< HEAD
       {note ? (
         <p className="mt-4 text-[12px] leading-5 text-[#7A8598]">{note}</p>
       ) : null}
 
+=======
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
     </div>
   );
 }

@@ -68,6 +68,7 @@ npm run dev
 > The front‑end will be available at `http://127.0.0.1:5173` by default.  
 > It automatically proxies API requests to the backend running on port 8000.
 
+<<<<<<< HEAD
 ### 4. Use the Application
 
 - **Login**: 
@@ -76,6 +77,9 @@ npm run dev
 - Explore dashboards, maps, disease reports, etc.
 
 ### 5. Production Build (optional)
+=======
+### 4. Production Build (optional)
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
 
 ```bash
 # In the front‑end folder

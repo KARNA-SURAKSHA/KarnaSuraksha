@@ -15,8 +15,11 @@ import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 
 import { api } from "../../api";
+<<<<<<< HEAD
 import MedicalChatSources from "./MedicalChatSources";
 import { normalizeChatSources } from "../utils/chatSources";
+=======
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
 
 import heroRight from "../../assets/ui/medical-hero-right.png";
 import robot from "../../assets/ui/medical-robot.png";
@@ -300,7 +303,10 @@ export default function MedicalChatbot({
               response?.message ||
               response?.answer ||
               "I couldn't generate a response right now.",
+<<<<<<< HEAD
             sources: normalizeChatSources(response?.sources),
+=======
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
             time: "Now",
           },
         ]
@@ -898,6 +904,7 @@ export default function MedicalChatbot({
 
                       ) : (
 
+<<<<<<< HEAD
                         <>
                           <MedicalMarkdown
                             content={
@@ -908,6 +915,13 @@ export default function MedicalChatbot({
                             sources={message.sources}
                           />
                         </>
+=======
+                        <MedicalMarkdown
+                          content={
+                            message.content
+                          }
+                        />
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
 
                       )}
 

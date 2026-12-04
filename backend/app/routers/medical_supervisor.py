@@ -41,6 +41,12 @@ def supervisor_district(
     """
     Return the district assigned to the logged-in Medical Supervisor.
 
+<<<<<<< HEAD
+=======
+    Older supervisor accounts that do not yet have a district assigned
+    fall back to Kodagu for backward compatibility.
+
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
     Returns a plain dict (Firestore document data), not a SQLAlchemy
     object, since District now lives in Firestore.
     """
@@ -53,6 +59,7 @@ def supervisor_district(
         None,
     )
 
+<<<<<<< HEAD
     if not district_id:
         raise HTTPException(
             status_code=403,
@@ -88,6 +95,38 @@ def supervisor_district(
         )
 
     return district_data
+=======
+    if district_id:
+        district_doc = (
+            firestore_db.collection("districts")
+            .document(str(district_id))
+            .get()
+        )
+
+        if district_doc.exists:
+            return district_doc.to_dict()
+
+    # Backward-compatible fallback
+    kodagu_docs = firestore_db.collection("districts").stream()
+    kodagu_doc = next(
+        (
+            doc for doc in kodagu_docs
+            if doc.to_dict().get("name", "").lower() == "kodagu"
+        ),
+        None,
+    )
+
+    if kodagu_doc:
+        return kodagu_doc.to_dict()
+
+    raise HTTPException(
+        status_code=403,
+        detail=(
+            "No district is assigned to this "
+            "Medical Supervisor."
+        ),
+    )
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
 
 
 def district_taluk_ids(
@@ -1854,6 +1893,7 @@ def risk_map(
 
 
 # ============================================================
+<<<<<<< HEAD
 # DISEASE LIST
 # ============================================================
 
@@ -1886,6 +1926,8 @@ def medical_diseases(
 
 
 # ============================================================
+=======
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
 # SUPERVISOR AGENTS
 # ============================================================
 

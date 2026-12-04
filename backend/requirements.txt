@@ -54,6 +54,7 @@ uvicorn>=0.30.6
 # FORM / OAUTH SUPPORT
 # ============================================================
 
+<<<<<<< HEAD
 python-multipart>=0.0.9
 
 
@@ -65,3 +66,6 @@ chromadb>=0.5.0
 numpy>=1.26
 onnxruntime>=1.18
 tokenizers>=0.19
+=======
+python-multipart>=0.0.9
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5

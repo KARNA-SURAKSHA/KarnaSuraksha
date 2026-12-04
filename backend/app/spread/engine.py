@@ -119,6 +119,7 @@ def predict_next_step(disease_profile: dict, connectivity: float, healthcare: fl
 
 def forecast(locations: List[dict], series: Dict[tuple, List[int]],
              start_week: int, weeks: int, neighbours: Dict[int, List[dict]],
+<<<<<<< HEAD
              diseases: List[str],
              series_weeks: Optional[Dict[tuple, List[int]]] = None) -> List[dict]:
     """Recursive multi-week forecast.
@@ -127,6 +128,12 @@ def forecast(locations: List[dict], series: Dict[tuple, List[int]],
     series_weeks: optional {(location_id, disease): [week numbers]}; when given,
                   each step is dated from that series' own last report week
                   (otherwise every series is dated from `start_week`).
+=======
+             diseases: List[str]) -> List[dict]:
+    """Recursive multi-week forecast.
+
+    series: {(location_id, disease): [cases oldest..latest]}
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
     """
     if not 1 <= weeks <= C.MAX_FORECAST_WEEKS:
         raise ValueError(f"weeks must be between 1 and {C.MAX_FORECAST_WEEKS}")
@@ -137,10 +144,13 @@ def forecast(locations: List[dict], series: Dict[tuple, List[int]],
     results: List[dict] = []
     week = start_week
 
+<<<<<<< HEAD
     def series_week(key, step):
         base = (series_weeks or {}).get(key) or [start_week]
         return add_weeks(base[-1], step)
 
+=======
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
     for step in range(1, weeks + 1):
         nxt = add_weeks(week, 1)
         new_state = {}
@@ -166,12 +176,20 @@ def forecast(locations: List[dict], series: Dict[tuple, List[int]],
                     "disease": disease,
                     "forecast_day": step,          # map component expects this key; unit = weeks
                     "forecast_week": step,
+<<<<<<< HEAD
                     "forecast_week_number": series_week(key, step),
                     "forecast_date": week_to_date(series_week(key, step)),
                     "previous_cases": cur,
                     "predicted_cases": pred,
                     "confidence": confidence_score(hist[key][:-1]),
                     "location_approximate": bool(loc.get("approximate")),
+=======
+                    "forecast_week_number": nxt,
+                    "forecast_date": week_to_date(nxt),
+                    "previous_cases": cur,
+                    "predicted_cases": pred,
+                    "confidence": confidence_score(hist[key][:-1]),
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
                 })
         state = new_state
         week = nxt

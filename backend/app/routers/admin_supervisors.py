@@ -46,7 +46,11 @@ class SupervisorCreate(BaseModel):
         max_length=200,
     )
 
+<<<<<<< HEAD
     district_id: int = Field(..., ge=1)
+=======
+    district_id: Optional[int] = None
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
 
 
 class SupervisorUpdate(BaseModel):
@@ -69,7 +73,11 @@ class SupervisorUpdate(BaseModel):
         max_length=200,
     )
 
+<<<<<<< HEAD
     district_id: Optional[int] = Field(default=None, ge=1)
+=======
+    district_id: Optional[int] = None
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
 
 
 class SupervisorStatus(BaseModel):
@@ -761,6 +769,7 @@ def create_supervisor(
             ),
         )
 
+<<<<<<< HEAD
     from ..firestore_db import db as firestore_db
 
     district_doc = (
@@ -779,6 +788,28 @@ def create_supervisor(
             ),
         )
 
+=======
+    if payload.district_id is not None:
+
+        from ..firestore_db import db as firestore_db
+
+        district_doc = (
+            firestore_db.collection("districts")
+            .document(str(payload.district_id))
+            .get()
+        )
+
+        if not district_doc.exists:
+
+            raise HTTPException(
+                status_code=404,
+                detail=(
+                    "Selected district "
+                    "was not found."
+                ),
+            )
+
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
     # --------------------------------------------------------
     # CREATE FIREBASE ACCOUNT
     #

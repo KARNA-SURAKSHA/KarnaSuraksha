@@ -33,7 +33,10 @@ def spread_meta(db: Session = Depends(get_db)):
         "latest_date": week_to_date(s["latest_week"]) if s["latest_week"] else None,
         "mapped_taluks": len(s["locations"]),
         "unmapped_taluks": s["unmapped"],
+<<<<<<< HEAD
         "approximate_taluks": s.get("approximate", []),
+=======
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
         "diseases": s["diseases"],
         "diseases_using_default_profile": [d for d in s["diseases"] if d not in C.DISEASE_PROFILES],
         "distance_threshold_km": C.DISTANCE_THRESHOLD_KM,
@@ -78,8 +81,12 @@ def spread_forecast(
 
     diseases = [disease] if disease else s["diseases"]
     neighbours = build_neighbours(s["locations"])
+<<<<<<< HEAD
     data = forecast(s["locations"], s["series"], s["latest_week"], weeks, neighbours, diseases,
                     series_weeks=s.get("weeks"))
+=======
+    data = forecast(s["locations"], s["series"], s["latest_week"], weeks, neighbours, diseases)
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
     # Neighbour influence is computed statewide; only the OUTPUT is filtered,
     # so a district view still reflects spread coming in from other districts.
     data = [r for r in data if _in_district(r, district)]

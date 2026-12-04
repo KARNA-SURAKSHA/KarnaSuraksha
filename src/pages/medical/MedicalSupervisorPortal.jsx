@@ -416,9 +416,12 @@ export default function MedicalSupervisorPortal({
     reports:
       [],
 
+<<<<<<< HEAD
     analytics:
       null,
 
+=======
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
     riskMap:
       [],
 
@@ -486,7 +489,10 @@ export default function MedicalSupervisorPortal({
 
           const [
             overview,
+<<<<<<< HEAD
             analytics,
+=======
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
             riskMap,
             emerging,
             agents,
@@ -496,10 +502,13 @@ export default function MedicalSupervisorPortal({
             await Promise.all([
               api.getMedicalOverview(),
 
+<<<<<<< HEAD
               api.getMedicalAnalytics(
                 8
               ),
 
+=======
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
               api.getMedicalRiskMap(),
 
               api.getMedicalEmergingDiseases(),
@@ -522,8 +531,11 @@ export default function MedicalSupervisorPortal({
             reports:
               normalizedReports,
 
+<<<<<<< HEAD
             analytics,
 
+=======
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
             riskMap:
               Array.isArray(
                 riskMap
@@ -1009,6 +1021,13 @@ export default function MedicalSupervisorPortal({
               data.reports
             }
 
+<<<<<<< HEAD
+=======
+            overview={
+              data.overview
+            }
+
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
             onRefresh={() =>
               load(
                 true
@@ -1055,8 +1074,13 @@ export default function MedicalSupervisorPortal({
 
           <SurveillanceAnalytics
 
+<<<<<<< HEAD
             data={
               data.analytics
+=======
+            districtName={
+              districtName
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
             }
 
           />

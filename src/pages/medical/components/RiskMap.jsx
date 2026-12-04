@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import { useMemo, useState } from "react";
 import { ShieldAlert } from "lucide-react";
 import { Panel, RiskBadge } from "./MedicalUi";
@@ -25,4 +26,22 @@ export default function RiskMap({ data = [], districtName = "" }) {
     </Panel>
     <div className="rounded-xl border border-[#DDEBE1] bg-[#F3FAF5] p-4 text-[11px] text-[#2D7047]"><ShieldAlert size={17} className="mb-1" /><b>Risk interpretation:</b> Risk levels are based on current surveillance data and the prediction service. They support prioritisation and do not replace clinical assessment.</div>
   </div>;
+=======
+import AdminRiskMap from "../../admin/RiskMap";
+
+export default function RiskMap({
+  data = [],
+  districtName = "",
+}) {
+  return (
+    <AdminRiskMap
+      location={{
+        district: {
+          name: districtName,
+        },
+      }}
+      predictions={data}
+    />
+  );
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
 }

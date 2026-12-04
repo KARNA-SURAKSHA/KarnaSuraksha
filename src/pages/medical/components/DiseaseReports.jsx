@@ -56,6 +56,21 @@ const DISEASE_META = {
   },
 };
 
+<<<<<<< HEAD
+=======
+const KODAGU_TALUKS = [
+  "Virajpet",
+  "Madikeri",
+  "Kushalnagar",
+  "Somwarpet",
+  "Ponnampet",
+];
+
+const sameTaluk = (left, right) =>
+  String(left || "").trim().toLowerCase() ===
+  String(right || "").trim().toLowerCase();
+
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
 /* ============================================================
    DATE HELPERS
 ============================================================ */
@@ -2009,6 +2024,7 @@ export default function DiseaseReports({
      TALUKS
   ========================================================== */
 
+<<<<<<< HEAD
   const locations =
     overview?.locations || [];
 
@@ -2018,6 +2034,19 @@ export default function DiseaseReports({
         .map(
           (item) =>
             item.taluk_name
+=======
+  const taluks = useMemo(() => {
+    const normalizedDistrict = districtName
+      .trim()
+      .toLowerCase()
+      .replace(/\s+district$/, "");
+
+    const fromOverview =
+      (overview?.locations || [])
+        .map(
+          (item) =>
+            item.taluk_name?.trim()
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
         )
         .filter(Boolean);
 
@@ -2025,6 +2054,7 @@ export default function DiseaseReports({
       reports
         .map(
           (item) =>
+<<<<<<< HEAD
             item.taluk_name
         )
         .filter(Boolean);
@@ -2038,6 +2068,37 @@ export default function DiseaseReports({
   }, [
     locations,
     reports,
+=======
+            item.taluk_name?.trim()
+        )
+        .filter(Boolean);
+
+    const names = [
+      ...(normalizedDistrict === "kodagu"
+        ? KODAGU_TALUKS
+        : []),
+      ...fromOverview,
+      ...fromReports,
+    ];
+    const uniqueTaluks = new Map();
+
+    names.forEach((name) => {
+      const key = String(name).trim().toLowerCase();
+      if (key && !uniqueTaluks.has(key)) {
+        uniqueTaluks.set(key, String(name).trim());
+      }
+    });
+
+    const result = [...uniqueTaluks.values()];
+
+    return normalizedDistrict === "kodagu"
+      ? result
+      : result.sort((left, right) => left.localeCompare(right));
+  }, [
+    overview?.locations,
+    reports,
+    districtName,
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
   ]);
 
   /* ==========================================================
@@ -2058,14 +2119,24 @@ export default function DiseaseReports({
       );
 
     return taluks
+<<<<<<< HEAD
       .slice(0, 3)
+=======
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
       .map(
         (talukName) => {
           const currentRows =
             reports.filter(
               (report) =>
+<<<<<<< HEAD
                 report.taluk_name ===
                   talukName &&
+=======
+                sameTaluk(
+                  report.taluk_name,
+                  talukName
+                ) &&
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
                 (
                   !currentWeek ||
                   Number(
@@ -2077,8 +2148,15 @@ export default function DiseaseReports({
           const previousRows =
             reports.filter(
               (report) =>
+<<<<<<< HEAD
                 report.taluk_name ===
                   talukName &&
+=======
+                sameTaluk(
+                  report.taluk_name,
+                  talukName
+                ) &&
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
                 (
                   !previousWeek ||
                   Number(
@@ -2165,8 +2243,15 @@ export default function DiseaseReports({
               ?.agent_name ||
             reports.find(
               (report) =>
+<<<<<<< HEAD
                 report.taluk_name ===
                 talukName
+=======
+                sameTaluk(
+                  report.taluk_name,
+                  talukName
+                )
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
             )?.agent_name ||
             "—";
 
@@ -2272,8 +2357,15 @@ export default function DiseaseReports({
           (
             taluk ===
               "All Taluks" ||
+<<<<<<< HEAD
             report.taluk_name ===
               taluk
+=======
+            sameTaluk(
+              report.taluk_name,
+              taluk
+            )
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
           ) &&
 
           statusOk &&
@@ -2984,6 +3076,10 @@ export default function DiseaseReports({
       <div
         className="
           grid
+<<<<<<< HEAD
+=======
+          grid-cols-2
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
           gap-4
           lg:grid-cols-3
         "
@@ -3040,6 +3136,10 @@ export default function DiseaseReports({
         <div
           className="
             grid
+<<<<<<< HEAD
+=======
+            grid-cols-2
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
             gap-2.5
             xl:grid-cols-[1.45fr_.72fr_.72fr_.72fr_1fr]
           "
@@ -3048,6 +3148,11 @@ export default function DiseaseReports({
 
           <label
             className="
+<<<<<<< HEAD
+=======
+              col-span-2
+              xl:col-span-1
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
               flex
               h-11
               items-center

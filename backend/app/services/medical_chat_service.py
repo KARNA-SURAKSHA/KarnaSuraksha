@@ -2,10 +2,14 @@
 # AI MEDICAL CHATBOT SERVICE
 # ============================================================
 
+<<<<<<< HEAD
 import json
 import logging
 import os
 import re
+=======
+import os
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 
@@ -16,10 +20,13 @@ try:
 except ImportError:
     Groq = None
 
+<<<<<<< HEAD
 from .rag_retrieval_service import retrieve_medical_knowledge
 
 logger = logging.getLogger(__name__)
 
+=======
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
 
 # ============================================================
 # LOAD ENVIRONMENT VARIABLES
@@ -64,9 +71,12 @@ GROQ_MODEL = os.getenv(
     "openai/gpt-oss-20b",
 )
 
+<<<<<<< HEAD
 DEFAULT_MAX_COMPLETION_TOKENS = 2048
 RETRY_MAX_COMPLETION_TOKENS = 3072
 
+=======
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
 
 # ============================================================
 # DEBUG CONFIGURATION
@@ -239,6 +249,7 @@ Rules for the shape:
   "- **Seek Emergency Care**: ..." and keep the rest short.
 - Only a plain greeting such as "hello" may be answered
   with a single friendly sentence.
+<<<<<<< HEAD
 
 17. KNOWLEDGE-BASE GROUNDING FOR SPECIALIZED TOPICS:
 - When [RETRIEVED MEDICAL KNOWLEDGE] is empty or does not directly
@@ -247,6 +258,8 @@ Rules for the shape:
   surgical/clinical therapy, DO NOT fill in clinical details from memory.
 - Clearly state that the topic is not adequately covered by the current
   knowledge base and advise consulting a qualified healthcare professional.
+=======
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
 """
 
 
@@ -264,6 +277,7 @@ def fallback_response() -> str:
     )
 
 
+<<<<<<< HEAD
 def incomplete_response_fallback() -> str:
 
     return (
@@ -295,6 +309,8 @@ def insufficient_kb_response() -> str:
     )
 
 
+=======
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
 # ============================================================
 # CONVERSATION NORMALIZATION
 # ============================================================
@@ -440,6 +456,11 @@ def looks_like_medication_request(
 
         "dosage",
 
+<<<<<<< HEAD
+=======
+        "dose",
+
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
         "how many tablets",
 
         "how many pills",
@@ -472,6 +493,7 @@ def looks_like_medication_request(
     return any(
         term in text
         for term in medication_terms
+<<<<<<< HEAD
     ) or bool(re.search(r"(?<!-)\bdose\b", text))
 
 
@@ -675,6 +697,9 @@ def is_specialized_unsupported_topic(
             return True
 
     return False
+=======
+    )
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
 
 
 # ============================================================
@@ -694,6 +719,7 @@ def medication_safety_response() -> str:
     )
 
 
+<<<<<<< HEAD
 PROVENANCE_PATH = (
     BASE_DIR.parent / "medical_knowledge_base" / "metadata" / "document_provenance.json"
 )
@@ -845,11 +871,17 @@ def build_source_attributions(
     return sources
 
 
+=======
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
 # ============================================================
 # MAIN AI FUNCTION
 # ============================================================
 
+<<<<<<< HEAD
 def generate_medical_response_with_sources(
+=======
+def generate_medical_response(
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
     message: str,
     conversation: Optional[
         List[Dict[str, Any]]
@@ -858,7 +890,11 @@ def generate_medical_response_with_sources(
         Dict[str, Any]
     ] = None,
     home_relief_context: str = "",
+<<<<<<< HEAD
 ) -> Dict[str, Any]:
+=======
+) -> str:
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
 
     # ========================================================
     # VALIDATE MESSAGE
@@ -892,6 +928,7 @@ def generate_medical_response_with_sources(
     if looks_like_medication_request(
         message
     ):
+<<<<<<< HEAD
         return {
             "response": medication_safety_response(),
             "sources": [],
@@ -908,6 +945,13 @@ def generate_medical_response_with_sources(
 
     # ========================================================
     # CHECK GROQ PACKAGE & API KEY
+=======
+        return medication_safety_response()
+
+
+    # ========================================================
+    # CHECK GROQ PACKAGE
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
     # ========================================================
 
     if Groq is None:
@@ -917,6 +961,7 @@ def generate_medical_response_with_sources(
             "Groq package is not installed."
         )
 
+<<<<<<< HEAD
         return {
             "response": (
                 "The AI medical service is not configured "
@@ -924,6 +969,17 @@ def generate_medical_response_with_sources(
             ),
             "sources": [],
         }
+=======
+        return (
+            "The AI medical service is not configured "
+            "correctly because the Groq package is missing."
+        )
+
+
+    # ========================================================
+    # CHECK API KEY
+    # ========================================================
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
 
     if not GROQ_API_KEY:
 
@@ -932,6 +988,7 @@ def generate_medical_response_with_sources(
             "GROQ_API_KEY is missing."
         )
 
+<<<<<<< HEAD
         return {
             "response": (
                 "The AI medical assistant is not configured yet.\n\n"
@@ -940,6 +997,33 @@ def generate_medical_response_with_sources(
             ),
             "sources": [],
         }
+=======
+        return (
+            "The AI medical assistant is not configured yet.\n\n"
+            "Please configure the GROQ_API_KEY in the "
+            "backend .env file."
+        )
+
+
+    # ========================================================
+    # CREATE GROQ CLIENT
+    # ========================================================
+
+    try:
+
+        client = Groq(
+            api_key=GROQ_API_KEY
+        )
+
+    except Exception as exc:
+
+        print(
+            "Medical chatbot client error:",
+            repr(exc),
+        )
+
+        return fallback_response()
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
 
 
     # ========================================================
@@ -963,6 +1047,7 @@ def generate_medical_response_with_sources(
 
 
     # ========================================================
+<<<<<<< HEAD
     # RAG RETRIEVAL (LOCAL CHROMADB)
     # ========================================================
 
@@ -987,6 +1072,8 @@ def generate_medical_response_with_sources(
 
 
     # ========================================================
+=======
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
     # BUILD MESSAGES
     # ========================================================
 
@@ -997,6 +1084,11 @@ def generate_medical_response_with_sources(
                 SYSTEM_PROMPT
                 + location_context
                 + ("\n\n" + home_relief_context if home_relief_context else "")
+<<<<<<< HEAD
+=======
+                + ("\n\n" + home_relief_context if home_relief_context else "")
+                + ("\n\n" + home_relief_context if home_relief_context else "")
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
             ),
         }
     ]
@@ -1010,6 +1102,7 @@ def generate_medical_response_with_sources(
     # ENSURE CURRENT MESSAGE EXISTS
     # ========================================================
 
+<<<<<<< HEAD
     user_content = (
         f"{rag_context}\n\n[CITIZEN QUESTION]\n{message}"
         if rag_context
@@ -1030,6 +1123,18 @@ def generate_medical_response_with_sources(
             {
                 "role": "user",
                 "content": user_content,
+=======
+    if not history or not (
+        history[-1]["role"] == "user"
+        and
+        history[-1]["content"] == message
+    ):
+
+        messages.append(
+            {
+                "role": "user",
+                "content": message,
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
             }
         )
 
@@ -1040,6 +1145,7 @@ def generate_medical_response_with_sources(
 
     try:
 
+<<<<<<< HEAD
         client = Groq(
             api_key=GROQ_API_KEY
         )
@@ -1088,10 +1194,50 @@ def generate_medical_response_with_sources(
             )
 
         if not content:
+=======
+        response = (
+            client
+            .chat
+            .completions
+            .create(
+                model=GROQ_MODEL,
+                messages=messages,
+                temperature=0.2,
+                max_tokens=700,
+            )
+        )
+
+
+        # ----------------------------------------------------
+        # CHECK RESPONSE
+        # ----------------------------------------------------
+
+        if not response.choices:
+
+            print(
+                "Medical chatbot error: "
+                "Groq returned no choices."
+            )
+
+            return fallback_response()
+
+
+        content = (
+            response
+            .choices[0]
+            .message
+            .content
+        )
+
+
+        if not content:
+
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
             print(
                 "Medical chatbot error: "
                 "Groq returned empty content."
             )
+<<<<<<< HEAD
             return {
                 "response": fallback_response(),
                 "sources": [],
@@ -1127,6 +1273,13 @@ def generate_medical_response_with_sources(
             "response": content,
             "sources": final_sources,
         }
+=======
+
+            return fallback_response()
+
+
+        return content.strip()
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
 
 
     # ========================================================
@@ -1151,6 +1304,7 @@ def generate_medical_response_with_sources(
             "=================================================="
         )
 
+<<<<<<< HEAD
         return {
             "response": fallback_response(),
             "sources": [],
@@ -1175,3 +1329,6 @@ def generate_medical_response(
         home_relief_context=home_relief_context,
     )
     return result["response"]
+=======
+        return fallback_response()
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5

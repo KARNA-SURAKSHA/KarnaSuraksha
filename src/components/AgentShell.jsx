@@ -4,12 +4,16 @@ import {
   ChevronDown,
   ClipboardList,
   FileText,
+<<<<<<< HEAD
   HeartPulse,
+=======
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
   History,
   LayoutDashboard,
   LogOut,
   Menu,
   ShieldAlert,
+<<<<<<< HEAD
   ShieldCheck,
   UserRound,
   Users,
@@ -17,10 +21,19 @@ import {
 } from "lucide-react";
 import { FaGithub, FaLinkedin, FaTwitter } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
+=======
+  UserRound,
+  X,
+} from "lucide-react";
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
 
 import { api } from "../api";
 import { useAuth } from "../context/AuthContext";
 import NotificationManager from "./notifications/NotificationManager";
+<<<<<<< HEAD
+=======
+import AgentFooter from "./AgentFooter";
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
 import emblem from "../assets/landing/emblem.png";
 
 import "./AgentShell.css";
@@ -569,6 +582,7 @@ export default function AgentShell({
     </div>
   );
 }
+<<<<<<< HEAD
 
 /* ============================================================
    AGENT FOOTER
@@ -624,3 +638,5 @@ function AgentFooter() {
     </footer>
   );
 }
+=======
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5

@@ -50,12 +50,35 @@ function weekLabel(w) {
   return w ? `Week ${w % 100}, ${Math.floor(w / 100)}` : "";
 }
 
+<<<<<<< HEAD
 export default function SpreadCasesTable() {
+=======
+export default function SpreadCasesTable({
+  district = "",
+}) {
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
   const [state, setState] = useState({ rows: [], week: null, loading: true, error: "" });
   const [query, setQuery] = useState("");
   const [disease, setDisease] = useState("All");
   const [sort, setSort] = useState({ key: "cases", dir: "desc" });
   const [limit, setLimit] = useState(15);
+<<<<<<< HEAD
+=======
+  const districtKey = district.trim().toLowerCase();
+
+  const scopedRows = useMemo(
+    () =>
+      districtKey
+        ? state.rows.filter(
+            (row) =>
+              String(row.district || "")
+                .trim()
+                .toLowerCase() === districtKey
+          )
+        : state.rows,
+    [state.rows, districtKey]
+  );
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
 
   useEffect(() => {
     const controller = new AbortController();
@@ -72,13 +95,22 @@ export default function SpreadCasesTable() {
   }, []);
 
   const diseases = useMemo(
+<<<<<<< HEAD
     () => [...new Set(state.rows.map((r) => r.disease))].sort(),
     [state.rows]
+=======
+    () => [...new Set(scopedRows.map((r) => r.disease))].sort(),
+    [scopedRows]
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
   );
 
   const visible = useMemo(() => {
     const q = query.trim().toLowerCase();
+<<<<<<< HEAD
     const filtered = state.rows.filter(
+=======
+    const filtered = scopedRows.filter(
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
       (r) =>
         (disease === "All" || r.disease === disease) &&
         (!q ||
@@ -99,7 +131,11 @@ export default function SpreadCasesTable() {
       if (typeof x === "string") return x.localeCompare(y) * dir;
       return (x - y) * dir;
     });
+<<<<<<< HEAD
   }, [state.rows, query, disease, sort]);
+=======
+  }, [scopedRows, query, disease, sort]);
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
 
   const totalCases = visible.reduce((s, r) => s + r.cases, 0);
 
@@ -120,10 +156,22 @@ export default function SpreadCasesTable() {
       <div className="mb-3 flex flex-wrap items-center gap-3">
         <div>
           <h3 className="flex items-center gap-2 text-[15px] font-bold text-[#13264B]">
+<<<<<<< HEAD
             <Table2 size={16} /> All reported cases in Karnataka
           </h3>
           <p className="text-[12px] text-[#667085]">
             Latest report for every taluk and disease{state.week ? ` · up to ${weekLabel(state.week)}` : ""}.
+=======
+            <Table2 size={16} />{" "}
+            {district
+              ? `All reported cases in ${district}`
+              : "All reported cases in Karnataka"}
+          </h3>
+          <p className="text-[12px] text-[#667085]">
+            Latest report for every taluk and disease
+            {district ? ` in ${district}` : ""}
+            {state.week ? ` · up to ${weekLabel(state.week)}` : ""}.
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
             Trend compares with the taluk&apos;s previous report.
           </p>
         </div>

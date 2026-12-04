@@ -24,7 +24,10 @@ def load_snapshot(db: Session) -> dict:
       "weeks":     {(taluk_id, disease): [week numbers aligned with series]},
       "latest_week": int | None,
       "unmapped":  [taluk names that have reports but no coordinates],
+<<<<<<< HEAD
       "approximate": [taluk names placed near their district anchor],
+=======
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
       "diseases":  [disease names that have data],
     }
     """
@@ -57,6 +60,7 @@ def load_snapshot(db: Session) -> dict:
 
     locations: List[dict] = []
     unmapped: List[str] = []
+<<<<<<< HEAD
     approximate: List[str] = []
     mapped_ids = set()
     for taluk, district in taluk_rows:
@@ -66,6 +70,14 @@ def load_snapshot(db: Session) -> dict:
             continue
         if geo.get("approximate"):
             approximate.append(taluk.name)
+=======
+    mapped_ids = set()
+    for taluk, district in taluk_rows:
+        geo = resolve_geo(taluk.name)
+        if geo is None:
+            unmapped.append(taluk.name)
+            continue
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
         locations.append({
             "id": taluk.id, "name": taluk.name, "district": district.name, **geo,
         })
@@ -88,7 +100,10 @@ def load_snapshot(db: Session) -> dict:
         "weeks": weeks,
         "latest_week": max(all_weeks) if all_weeks else None,
         "unmapped": sorted(unmapped),
+<<<<<<< HEAD
         "approximate": sorted(approximate),
+=======
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
         "diseases": sorted({d for (_t, d) in series}),
     }
 
@@ -96,11 +111,15 @@ def load_snapshot(db: Session) -> dict:
 def current_records(snapshot: dict, disease: str = None) -> List[dict]:
     """'Current' view: each taluk's most recent real report per disease."""
     loc_by_id = {l["id"]: l for l in snapshot["locations"]}
+<<<<<<< HEAD
     # A report is stale when it is behind the newest week FOR ITS DISEASE
     # (comparing with the newest week of any disease made whole diseases stale).
     newest_by_disease: Dict[str, int] = {}
     for (_tid, dis), info in snapshot["latest"].items():
         newest_by_disease[dis] = max(newest_by_disease.get(dis, info["week"]), info["week"])
+=======
+    latest_week = snapshot["latest_week"]
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
     out = []
     for (tid, dis), info in snapshot["latest"].items():
         if disease and dis != disease:
@@ -123,8 +142,12 @@ def current_records(snapshot: dict, disease: str = None) -> List[dict]:
             "week_number": info["week"],
             "risk_level": risk,
             "is_hotspot": risk in ("High", "Critical"),
+<<<<<<< HEAD
             "is_stale": info["week"] < newest_by_disease[dis],   # agent is behind for this disease
             "location_approximate": bool(loc.get("approximate")),
+=======
+            "is_stale": info["week"] != latest_week,   # reporting agent is behind
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
         })
     out.sort(key=lambda r: (r["location_name"], r["disease"]))
     return out
@@ -173,10 +196,13 @@ def weekly_history(snapshot: dict, disease: str, district: str = None, weeks: in
 def all_cases(snapshot: dict) -> List[dict]:
     """Every taluk x disease with its latest report and recent trend (statewide)."""
     loc_by_id = {l["id"]: l for l in snapshot["locations"]}
+<<<<<<< HEAD
     newest_by_disease: Dict[str, int] = {}
     for (_tid, dis), wks in snapshot["weeks"].items():
         if wks:
             newest_by_disease[dis] = max(newest_by_disease.get(dis, wks[-1]), wks[-1])
+=======
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
     out = []
     for (tid, dis), values in snapshot["series"].items():
         loc = loc_by_id.get(tid)
@@ -200,7 +226,11 @@ def all_cases(snapshot: dict) -> List[dict]:
             "previous_cases": prev, "change": delta,
             "change_pct": None if not prev else round(delta / prev * 100, 1),
             "trend": direction, "recent": values[-5:],
+<<<<<<< HEAD
             "is_stale": week < newest_by_disease.get(dis, week),
+=======
+            "is_stale": week != snapshot["latest_week"],
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
         })
     out.sort(key=lambda r: (-r["cases"], r["district"], r["taluk"], r["disease"]))
     return out

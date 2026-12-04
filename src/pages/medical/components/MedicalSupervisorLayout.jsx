@@ -17,6 +17,10 @@ import {
   MapPinned,
   Menu,
   BarChart3,
+<<<<<<< HEAD
+=======
+  X,
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
   UserRoundCog,
 } from "lucide-react";
 
@@ -27,8 +31,17 @@ import {
 import medicalDoctor from "../../../assets/ui/medical-doctor.png";
 
 import supervisorLogo from "../../../assets/ui/medical-supervisor-logo.png";
+<<<<<<< HEAD
 
 import NotificationManager from "../../../components/notifications/NotificationManager";
+=======
+import emblem from "../../../assets/landing/emblem.png";
+
+import NotificationManager from "../../../components/notifications/NotificationManager";
+import AgentFooter from "../../../components/AgentFooter";
+
+import "./MedicalSupervisorLayout.css";
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
 
 
 // ============================================================
@@ -337,12 +350,27 @@ export default function MedicalSupervisorLayout({
   return (
 
     <div
+<<<<<<< HEAD
       className="
+=======
+      className={`
+        ms-supervisor-shell
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
         min-h-screen
         w-full
         bg-[#FBFCFB]
         text-[#17233D]
+<<<<<<< HEAD
       "
+=======
+        ${
+          activeTab === "alerts" ||
+          activeTab === "home-relief"
+            ? "ms-supervisor-shell-footer-bottom"
+            : ""
+        }
+      `}
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
     >
 
       {/* ======================================================
@@ -685,6 +713,10 @@ export default function MedicalSupervisorLayout({
 
       <header
         className="
+<<<<<<< HEAD
+=======
+          ms-supervisor-header
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
           fixed
           left-0
           right-0
@@ -700,6 +732,10 @@ export default function MedicalSupervisorLayout({
 
         <div
           className="
+<<<<<<< HEAD
+=======
+            ms-supervisor-header-inner
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
             flex
             h-full
             items-center
@@ -708,6 +744,17 @@ export default function MedicalSupervisorLayout({
           "
         >
 
+<<<<<<< HEAD
+=======
+          <div className="ms-mobile-brand">
+            <img src={emblem} alt="Karna Suraksha" />
+            <div>
+              <strong>Karna Suraksha</strong>
+              <span>Disease Surveillance Platform</span>
+            </div>
+          </div>
+
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
           {/* ==================================================
               MENU
               ================================================== */}
@@ -724,6 +771,10 @@ export default function MedicalSupervisorLayout({
             }
             aria-label="Toggle navigation"
             className="
+<<<<<<< HEAD
+=======
+              ms-supervisor-menu
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
               flex
               h-[40px]
               w-[40px]
@@ -736,10 +787,18 @@ export default function MedicalSupervisorLayout({
             "
           >
 
+<<<<<<< HEAD
             <Menu
               size={25}
               strokeWidth={1.7}
             />
+=======
+            {mobileOpen ? (
+              <X size={21} strokeWidth={1.8} />
+            ) : (
+              <Menu size={23} strokeWidth={1.8} />
+            )}
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
 
           </button>
 
@@ -750,6 +809,10 @@ export default function MedicalSupervisorLayout({
 
           <div
             className="
+<<<<<<< HEAD
+=======
+              ms-supervisor-header-controls
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
               flex
               items-center
               gap-[14px]
@@ -880,6 +943,10 @@ export default function MedicalSupervisorLayout({
               }
               aria-label="Notifications"
               className="
+<<<<<<< HEAD
+=======
+                ms-supervisor-notifications
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
                 relative
                 flex
                 h-[40px]
@@ -925,6 +992,10 @@ export default function MedicalSupervisorLayout({
                   )
                 }
                 className="
+<<<<<<< HEAD
+=======
+                  ms-supervisor-profile-button
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
                   flex
                   items-center
                   gap-[9px]
@@ -943,6 +1014,10 @@ export default function MedicalSupervisorLayout({
                   alt="Medical Supervisor"
                   draggable="false"
                   className="
+<<<<<<< HEAD
+=======
+                    ms-supervisor-profile-avatar
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
                     h-[42px]
                     w-[42px]
                     rounded-full
@@ -996,6 +1071,7 @@ export default function MedicalSupervisorLayout({
 
 
                 <ChevronDown
+<<<<<<< HEAD
                   size={15}
                   strokeWidth={1.8}
                   className={
@@ -1003,6 +1079,13 @@ export default function MedicalSupervisorLayout({
                       ? "rotate-180 transition-transform"
                       : "transition-transform"
                   }
+=======
+                  className={`ms-supervisor-profile-chevron ${
+                    profileOpen ? "rotate-180 transition-transform" : "transition-transform"
+                  }`}
+                  size={15}
+                  strokeWidth={1.8}
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
                 />
 
               </button>
@@ -1032,6 +1115,7 @@ export default function MedicalSupervisorLayout({
 
                   <div
                     className="
+<<<<<<< HEAD
                       border-b
                       border-[#E7ECE9]
                       bg-[#F6FBF7]
@@ -1107,6 +1191,8 @@ export default function MedicalSupervisorLayout({
 
                   <div
                     className="
+=======
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
                       p-[12px]
                     "
                   >
@@ -1224,6 +1310,7 @@ export default function MedicalSupervisorLayout({
                     </div>
 
 
+<<<<<<< HEAD
                     {/* ALERTS */}
 
                     <div
@@ -1391,6 +1478,11 @@ export default function MedicalSupervisorLayout({
 
                   </div>
 
+=======
+                  </div>
+
+
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
                 </div>
 
               )}
@@ -1436,6 +1528,10 @@ export default function MedicalSupervisorLayout({
 
       <main
         className="
+<<<<<<< HEAD
+=======
+          ms-supervisor-main
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
           min-h-screen
           bg-[#FBFCFB]
           pt-[89px]
@@ -1445,6 +1541,10 @@ export default function MedicalSupervisorLayout({
 
         <div
           className="
+<<<<<<< HEAD
+=======
+            ms-supervisor-main-inner
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
             w-full
             px-[30px]
             py-[18px]
@@ -1474,6 +1574,13 @@ export default function MedicalSupervisorLayout({
 
         </div>
 
+<<<<<<< HEAD
+=======
+        <div className="ms-supervisor-mobile-footer">
+          <AgentFooter />
+        </div>
+
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
       </main>
 
     </div>

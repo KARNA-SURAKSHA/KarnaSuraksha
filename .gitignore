@@ -93,6 +93,10 @@ Thumbs.db
 __pycache__/
 *.py[cod]
 
+<<<<<<< HEAD
 backend/karna-surashka-firebase-adminsdk-fbsvc-1a03919b01.json
 
 backend/models/
+=======
+backend/karna-surashka-firebase-adminsdk-fbsvc-1a03919b01.json
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5

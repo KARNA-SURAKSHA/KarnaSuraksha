@@ -13,8 +13,11 @@ import {
 import {
   api,
 } from "../../../api";
+<<<<<<< HEAD
 import MedicalChatSources from "../../../components/MedicalChatSources";
 import { normalizeChatSources } from "../../../utils/chatSources";
+=======
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
 
 
 // ============================================================
@@ -447,11 +450,14 @@ export default function DashboardChatbot({
 
             content:
               assistantText,
+<<<<<<< HEAD
 
             sources:
               normalizeChatSources(
                 response?.sources
               ),
+=======
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
           },
 
         ]
@@ -851,12 +857,15 @@ export default function DashboardChatbot({
                   latestAssistant.content
                 }
               />
+<<<<<<< HEAD
               <MedicalChatSources
                 sources={
                   latestAssistant.sources
                 }
                 compact
               />
+=======
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
 
             </div>
 

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import { BarChart3, TrendingUp } from "lucide-react";
 import { Panel } from "./MedicalUi";
 
@@ -14,4 +15,33 @@ export default function SurveillanceAnalytics({ data }) {
     </div>
     <Panel title="What this means"><div className="grid gap-3 md:grid-cols-3"><div className="rounded-xl border border-[#E7ECE9] p-4"><TrendingUp size={17} className="text-[#087A32]"/><div className="mt-2 text-[11px] font-semibold">Trend visibility</div><div className="mt-1 text-[10px] leading-4 text-[#718096]">Compare weekly totals to identify sustained increases or decreases.</div></div><div className="rounded-xl border border-[#E7ECE9] p-4"><BarChart3 size={17} className="text-[#3977D5]"/><div className="mt-2 text-[11px] font-semibold">Burden distribution</div><div className="mt-1 text-[10px] leading-4 text-[#718096]">Use disease totals to prioritise review and field follow-up.</div></div><div className="rounded-xl border border-[#E7ECE9] p-4"><span className="inline-flex h-5 w-5 items-center justify-center rounded-full bg-[#FFF3DD] text-[11px] text-[#D88B0D]">!</span><div className="mt-2 text-[11px] font-semibold">Decision support</div><div className="mt-1 text-[10px] leading-4 text-[#718096]">Analytics inform surveillance action; they are not a clinical diagnosis.</div></div></div></Panel>
   </div>;
+=======
+import SpreadAnalyticsLazy from "../../../components/spread/SpreadAnalyticsLazy";
+
+export default function SurveillanceAnalytics({
+  districtName = "",
+}) {
+  const district = districtName.trim();
+
+  return (
+    <div>
+      <div className="mb-5">
+        <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#9A9489]">
+          District-wide surveillance
+        </p>
+        <h2 className="mt-1 text-[20px] font-semibold text-[#1F3144]">
+          Analytics
+        </h2>
+        <p className="mt-1 text-[13px] text-[#7A8598]">
+          Data visualization and case records
+          {district ? ` for ${district} District` : " for the assigned district"}.
+        </p>
+      </div>
+      <SpreadAnalyticsLazy
+        district={district}
+        casesDistrict={district}
+      />
+    </div>
+  );
+>>>>>>> fe0407c8ffe7eea519a2a2fe489a0a3a634582d5
 }
